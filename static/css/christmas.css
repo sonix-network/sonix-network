@@ -1,0 +1,258 @@
+#navbar .navbar-brand:has(img) {
+  position: relative;
+}
+
+#navbar .navbar-brand:has(img)::after {
+  content: "";
+  position: absolute;
+  /* Center over the O in the wordmark, accounting for the brand link padding. */
+  left: calc(29.6% + 6px);
+  top: 0;
+  width: 40px;
+  height: 23px;
+  transform: translateX(-50%);
+  background: url("../img/santa-hat.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.home-carousel {
+  background-image:
+    linear-gradient(110deg, #102d26dd, #173b3077),
+    url("../img/carousel-switch-new.webp");
+}
+
+.home-carousel::before,
+.section-see-more::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 15px 19px, #fff9 1px, transparent 2px),
+    radial-gradient(circle at 43px 52px, #fff8 2px, transparent 3px),
+    radial-gradient(circle at 84px 27px, #fff7 1px, transparent 2px);
+  background-size: 89px 97px, 137px 121px, 173px 71px;
+  animation: christmas-snowfall 12s linear infinite;
+}
+
+.home-carousel > .container,
+.section-see-more > .container {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes christmas-snowfall {
+  to {
+    background-position: 89px 194px, 0 363px, -173px 142px;
+  }
+}
+
+.home-carousel .text-box {
+  background: #12392e;
+  border: 1px solid #e8c889;
+}
+
+.christmas-greeting {
+  color: #ffe3a9;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.home-carousel .text-box .btn,
+.section-see-more .btn,
+.btn.donate-cta-button {
+  background: #962e3b;
+  border-color: #f3a5a9;
+  color: #fff;
+  white-space: normal;
+}
+
+.home-carousel .text-box .btn:hover,
+.home-carousel .text-box .btn:focus,
+.section-see-more .btn:hover,
+.section-see-more .btn:focus,
+.btn.donate-cta-button:hover,
+.btn.donate-cta-button:focus {
+  background: #74202d;
+  border-color: #ffe3a9;
+  color: #fff;
+}
+
+.donate-cta-card,
+.contact-card {
+  background: #f0f6f1;
+  border-color: #d6e4da;
+  box-shadow: 0 12px 28px #12392e1a;
+}
+
+.donate-cta-icon,
+.contact-icon {
+  background: #daeade;
+  color: #28624f;
+}
+
+.donate-cta-content p,
+.contact-card p,
+.contact-card-compact ul,
+.box-simple p {
+  color: #355648;
+}
+
+#all > .background-white {
+  background-color: #fcfaf4;
+}
+
+#all > .clients-section,
+#all > .background-white:has(.traffic-stats) {
+  background-color: #f0f6f1;
+}
+
+#all > .bar.background-pentagon {
+  padding: 18px 0;
+  background:
+    linear-gradient(#91a89b, #91a89b) center calc(50% - 8px) / 100% 1px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 11px, #91a89b 11px 17px, transparent 17px 28px)
+      center calc(50% - 6px) / 28px 4px repeat-x,
+    #12392e;
+  border-block: 1px solid #d5b373;
+}
+
+#all > .bar.background-pentagon::before,
+#all > .bar.background-pentagon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-size: 112px 24px;
+  background-position: center;
+  background-repeat: repeat-x;
+  animation: christmas-lights 4s ease-in-out infinite;
+}
+
+#all > .bar.background-pentagon::before {
+  background-image:
+    radial-gradient(ellipse 4px 7px at 14px 15px, #fff3da, #ff6a73 60%, #c93d50 90%, transparent),
+    radial-gradient(ellipse 4px 7px at 70px 15px, #fff7dc, #ffcf69 60%, #cd8d2b 90%, transparent),
+    radial-gradient(circle 11px at 14px 15px, #ff6a7350, transparent),
+    radial-gradient(circle 11px at 70px 15px, #ffcf6950, transparent);
+}
+
+#all > .bar.background-pentagon::after {
+  background-image:
+    radial-gradient(ellipse 4px 7px at 42px 15px, #e1fff0, #71e9a1 60%, #36a867 90%, transparent),
+    radial-gradient(ellipse 4px 7px at 98px 15px, #e4faff, #76d6ff 60%, #398eb8 90%, transparent),
+    radial-gradient(circle 11px at 42px 15px, #71e9a150, transparent),
+    radial-gradient(circle 11px at 98px 15px, #76d6ff50, transparent);
+  animation-delay: -2s;
+}
+
+@keyframes christmas-lights {
+  0%, 35%, 100% { opacity: 1; }
+  55%, 80% { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-carousel::before,
+  .section-see-more::before,
+  #all > .bar.background-pentagon::before,
+  #all > .bar.background-pentagon::after {
+    animation: none;
+  }
+}
+
+#heading-breadcrumbs {
+  background: #e7f0e9;
+  border-bottom: 1px solid #d5b373;
+}
+
+.heading :is(h1, h2, h3, h4, h5) {
+  border-bottom-color: #962e3b;
+}
+
+#all > section.background-white .heading h2 {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+#all > section.background-white .heading h2::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  width: 100px;
+  max-width: 90%;
+  height: 13px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 3px 4px at 10px 8px, #f8d883, #a77126 80%, transparent),
+    radial-gradient(ellipse 3px 4px at 30px 8px, #eda5a5, #962e3b 80%, transparent),
+    radial-gradient(ellipse 3px 4px at 50px 8px, #f8d883, #a77126 80%, transparent),
+    radial-gradient(ellipse 3px 4px at 70px 8px, #eda5a5, #962e3b 80%, transparent),
+    radial-gradient(ellipse 3px 4px at 90px 8px, #f8d883, #a77126 80%, transparent),
+    repeating-linear-gradient(90deg, transparent 0 9px, #597267 9px 11px, transparent 11px 20px)
+      top / 100% 5px no-repeat;
+}
+
+.box-simple,
+.traffic-stat,
+.chart-box,
+.ix-location,
+.customers-swiper .swiper-slide {
+  background-color: #fff;
+  border: 1px solid #d6e4da;
+  box-shadow: 0 8px 20px #12392e14;
+}
+
+.box-simple .icon {
+  background: #e8f2eb;
+  color: #28624f;
+}
+
+.box-simple:hover {
+  box-shadow: 0 16px 34px #12392e24;
+}
+
+.ix-location ul li a:hover,
+.ix-location ul li a:focus-visible {
+  color: #962e3b;
+}
+
+.traffic-value,
+.ix-location h4,
+.ix-location ul li a {
+  color: #28624f;
+}
+
+.section-see-more .dark-mask {
+  background: #0c3025c9;
+  opacity: 1;
+}
+
+#footer {
+  background: #12392e;
+  border-top: 3px solid #e8c889;
+}
+
+#footer ul li a {
+  color: #e6eae7;
+}
+:root {
+  --primary-accent: #28624f;
+  --navbar-border-top: #962e3b;
+  --button-border: #194737;
+  --link-focus: #194737;
+  --form-shadow: #28624f66;
+  --pagination-bg: #d7e8df;
+  --link-hover-bg: #194737;
+  --navbar-focus: #d7e8df;
+  --swiper-theme-color: #962e3b;
+}
+
+
+#copyright {
+  background: #0d2921;
+  color: #dfece4;
+}
