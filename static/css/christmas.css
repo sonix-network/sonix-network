@@ -1,3 +1,10 @@
+#navbar {
+  background:
+    repeating-linear-gradient(135deg, #a7712624 0 1px, transparent 1px 5px, #c99a4914 5px 15px, transparent 15px 32px),
+    repeating-linear-gradient(45deg, #a7712624 0 1px, transparent 1px 5px, #c99a4914 5px 15px, transparent 15px 32px),
+    #fffdf7;
+}
+
 #navbar .navbar-brand:has(img) {
   position: relative;
 }
@@ -49,8 +56,22 @@
 }
 
 .home-carousel .text-box {
-  background: #12392e;
+  position: relative;
+  isolation: isolate;
+  background:
+    repeating-linear-gradient(135deg, #f8d7af80 0 1px, transparent 1px 5px, #3e101c99 5px 13px, transparent 13px 22px),
+    repeating-linear-gradient(45deg, #f8d7af80 0 1px, transparent 1px 5px, #3e101c99 5px 13px, transparent 13px 22px),
+    #962e3b;
   border: 1px solid #e8c889;
+}
+
+.home-carousel .text-box::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  z-index: -1;
+  border-radius: 6px;
+  background: #12392e;
 }
 
 .christmas-greeting {
@@ -171,12 +192,12 @@
   border-bottom-color: #962e3b;
 }
 
-#all > section.background-white .heading h2 {
+#all > section:is(.background-white, .sponsors-section) .heading h2 {
   position: relative;
   margin-bottom: 16px;
 }
 
-#all > section.background-white .heading h2::after {
+#all > section:is(.background-white, .sponsors-section) .heading h2::after {
   content: "";
   position: absolute;
   top: calc(100% + 5px);
@@ -194,6 +215,27 @@
     radial-gradient(ellipse 3px 4px at 90px 8px, #f8d883, #a77126 80%, transparent),
     repeating-linear-gradient(90deg, transparent 0 9px, #597267 9px 11px, transparent 11px 20px)
       top / 100% 5px no-repeat;
+}
+
+.sponsors-section {
+  background-color: #fcfaf4;
+}
+
+.sponsors-panel {
+  background: linear-gradient(135deg, #28624f, #12392e);
+  border: 1px solid #e8c889;
+  box-shadow: 0 16px 36px #12392e24;
+  color: #12392e;
+}
+
+.sponsor-card:hover,
+.sponsor-card:focus {
+  box-shadow: 0 10px 24px #0d29215c;
+  outline-color: #e8c889;
+}
+
+.sponsor-logo-dark {
+  background-color: #12392e;
 }
 
 .box-simple,
