@@ -7,9 +7,9 @@
   position: absolute;
   /* Center over the O in the wordmark, accounting for the brand link padding. */
   left: calc(29.6% + 6px);
-  top: 0;
-  width: 40px;
-  height: 23px;
+  top: -3px;
+  width: 46px;
+  height: 26px;
   transform: translateX(-50%);
   background: url("../img/santa-hat.svg") center / contain no-repeat;
   pointer-events: none;
