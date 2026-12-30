@@ -101,7 +101,7 @@ main.blog[data-season="new-year"] {
 }
 
 /* The homepage keeps the seasonal section heading and divider. */
-.clients-section:has(+ #latest-posts) {
+#latest-posts + .clients-section {
   margin-bottom: 0;
 }
 
