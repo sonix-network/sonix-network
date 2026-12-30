@@ -9,9 +9,7 @@
             <source src="img/banner.mp4" type="video/webm">
         </video>
         {{ end }}
-        {{ if eq $season "new-year" }}
-        <div class="new-year-fireworks" aria-hidden="true"></div>
-        {{ end }}
+        <div class="new-year-fireworks" aria-hidden="true"{{ if ne $season "new-year" }} hidden{{ end }}></div>
         <div class="container">
             <div class="homepage-swiper swiper"
                 data-autoplay="{{ default true .Site.Params.CarouselHomepage.auto_play }}"
@@ -23,11 +21,8 @@
                         <div class="row">
                             <div class="container-fluid">
                                 <div class="text-box">
-                                    {{ if eq $season "christmas" }}
-                                    <p class="christmas-greeting">God jul from SONIX</p>
-                                    {{ else if eq $season "new-year" }}
-                                    <p class="new-year-greeting">Gott nytt år from SONIX</p>
-                                    {{ end }}
+                                    <p class="christmas-greeting"{{ if ne $season "christmas" }} hidden{{ end }}>God jul from SONIX</p>
+                                    <p class="new-year-greeting"{{ if ne $season "new-year" }} hidden{{ end }}>Gott nytt år from SONIX</p>
                                     <h1>{{ .title | safeHTML }}</h1>
                                     <h2>{{ .description | safeHTML }}</h2>
                                     <a href="/join/" class="btn btn-template-transparent-black btn-lg">

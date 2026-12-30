@@ -1,0 +1,33 @@
+{{ define "main" }}
+  {{ $long := gt .ReadingTime 1 }}
+  <article{{ if $long }} class="long-post"{{ end }}>
+    <header id="heading-breadcrumbs" class="blog-heading">
+      <div class="container">
+        <a href="{{ .CurrentSection.RelPermalink }}">← All posts</a>
+        <h1>{{ .Title }}</h1>
+        <p>{{ partial "blog-date.html" . }} · {{ .Param "author" }}</p>
+      </div>
+    </header>
+    <div id="content" class="container blog-article">
+      {{ partial "blog-cover.html" . }}
+      <div id="post-content">{{ .Content }}</div>
+      {{ partial "blog-tags.html" . }}
+      {{ with .Params.source }}
+        <p class="blog-source"><a href="{{ . }}"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> Originally published on LinkedIn</a></p>
+      {{ end }}
+      {{ if or .PrevInSection .NextInSection }}
+        <nav class="blog-nav" aria-label="More posts">
+          {{ with .PrevInSection }}
+            <a href="{{ .RelPermalink }}" rel="prev"><span>← Older post</span>{{ .Title }}</a>
+          {{ end }}
+          {{ with .NextInSection }}
+            <a href="{{ .RelPermalink }}" rel="next"><span>Newer post →</span>{{ .Title }}</a>
+          {{ end }}
+        </nav>
+      {{ end }}
+    </div>
+  </article>
+  {{ if $long }}
+    <script defer src="{{ "js/blog-decorations.js" | relURL }}"></script>
+  {{ end }}
+{{ end }}

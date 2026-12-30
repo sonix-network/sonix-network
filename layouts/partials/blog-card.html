@@ -1,0 +1,16 @@
+<article class="blog-card">
+  {{ partial "blog-cover.html" . }}
+  <div class="blog-card-body">
+    <div class="blog-meta">
+      {{ partial "blog-date.html" . }}
+      {{ partial "blog-tags.html" . }}
+    </div>
+    {{ if page.IsHome }}
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ else }}
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ end }}
+    <p>{{ .Description | default (.Summary | plainify | truncate 160) }}</p>
+    <span aria-hidden="true">Read post →</span>
+  </div>
+</article>

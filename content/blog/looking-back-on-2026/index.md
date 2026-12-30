@@ -1,0 +1,153 @@
++++
+title = "SONIX – Looking back on 2026"
+date = 2026-12-30T18:00:00+01:00
+author = "SONIX Team"
+tags = ["Year in review"]
+description = "Stockholm passed 10 Tbit/s of connected capacity. And what is it about the second Tuesday of the month?"
+banner_alt = "Gold SONIX wordmark and “Looking back on 2026” above strands of light against a midnight blue sky."
++++
+
+Just in time for Christmas, [SONIX Stockholm](https://www.peeringdb.com/ix/3607) passed **10 Tbit/s of connected capacity**.
+
+We added 3.5 Tbit/s in Stockholm this year alone. For a bit of perspective, that’s more than we had in all of Stockholm [two years ago](/blog/growing-all-across-sweden/).
+
+On April 1, we did the maths on a [500% increase in our monthly port fee](/blog/monthly-fee-adjustment/). The new price would be **[0 SEK per month](/faq/#how-much-does-a-port-cost)**. That price still stands.
+
+## The recap
+
+In [last year’s review](/blog/looking-back-on-2025/), we were taking sign-ups for our next point of presence at [Obenet Riverlake](https://www.peeringdb.com/fac/16189) in Älvsjö. Today, **16 networks** peer there, with **2.72 Tbit/s** of connected capacity between them.
+
+- **200G peering ports** are an unusual sight at SONIX. **Blu Networks** ([AS203909](https://www.peeringdb.com/asn/203909)) became our first member to use one this year. They now have two at Riverlake.
+- We’re up from five to **eight 400G peering ports** across SONIX.
+- **15 members** have more than **100 Gbit/s** of combined peering capacity across our three cities. Three of them exceed **400 Gbit/s**.
+- **14 networks** on our current [member list](/members/) joined us in 2026.
+- On December 8, incoming traffic on our peering ports averaged **382.6 Gbit/s** over a full hour.
+
+Our traffic figures run through **December 30 at 18:00 Stockholm time**. There’s still time for someone to make us redraw the graphs.
+
+## Growth across Sweden
+
+In Stockholm, the number of networks registered at the exchange in PeeringDB grew from **73 to 87**, up 19%. Their combined port capacity rose from **6.59 to 10.09 Tbit/s**, an increase of 53%.
+
+{{< chart src="stockholm.png" alt="Stockholm grew from five registered networks in 2021 to 87 in December 2026. Capacity rose from 6.59 to 10.09 Tbit/s during 2026." caption="Stockholm’s registered networks and connected capacity since 2021." >}}
+
+[Gothenburg](https://www.peeringdb.com/ix/3745) finished the period where it started, with seven networks and 370 Gbit/s. [Malmö](https://www.peeringdb.com/ix/4292) went from eight networks and 440 Gbit/s to seven networks and 430 Gbit/s.
+
+{{< chart src="regions.png" alt="Gothenburg held steady at 370 Gbit/s and seven networks in 2026. Malmö ended the period with seven networks and 430 Gbit/s." caption="Gothenburg and Malmö over the past four years." >}}
+
+We used Internet Society Pulse’s monthly snapshots for [Stockholm](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1019/), [Gothenburg](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1064/) and [Malmö](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1305/) and took a fresh reading from PeeringDB on December 30. These figures depend on networks keeping their registrations up to date.
+
+How many networks does that make across Sweden? Some peer in more than one city. Counting each autonomous system number (ASN) once, our own [IXP Manager records](https://manager.sonix.network/api/v4/member-export/ixf/1.0) show **96 active peering networks**.
+
+Here’s who’s above 100 Gbit/s when we add up each member’s active peering ports across Stockholm, Gothenburg and Malmö.
+
+- **Over 400 Gbit/s** — Obenet, CoreWeave and FYX
+- **400 Gbit/s** — Blu Networks, Edgevana, Hurricane Electric, Meta and r0cket.cloud
+- **200 Gbit/s** — Baffin Bay Networks, ELASTX, GlobalConnect, Tele2 and Teleservice
+- **110 Gbit/s** — Ansluten and Cloudflare
+
+## How does 10 Tbit/s compare?
+
+On December 30, we counted **70 exchange listings worldwide** with more than 10 Tbit/s of registered capacity in PeeringDB. Only one was in the Nordics. [SONIX Stockholm](https://www.peeringdb.com/ix/3607) ranked **1st in the Nordics, 28th in Europe and 70th worldwide**.
+
+We added up the port speeds registered under each [PeeringDB exchange ID](https://docs.peeringdb.com/api_specs/). That means [Netnod Stockholm GREEN](https://www.peeringdb.com/ix/70) and [BLUE](https://www.peeringdb.com/ix/2846), for example, count as separate exchanges in this comparison.
+
+{{< chart src="nordic-capacity.png" alt="The five largest Nordic listings by registered capacity were SONIX Stockholm at 10.09 Tbit/s, Netnod Stockholm GREEN at 9.38, Netnod Stockholm BLUE at 9.03, PITER-IX Helsinki at 5.84 and FICIX 2 Helsinki at 4.25." caption="With 87 registered networks, SONIX Stockholm ranked 4th in the Nordics and 69th in Europe by network count, and tied for 167th worldwide." >}}
+
+## Welcome to SONIX!
+
+We’ve launched the [SONIX blog](/blog/)! You can now browse [connection announcements](/tags/connections/) and past year-end reviews from [LinkedIn](https://www.linkedin.com/company/sonix-network/) right here on our website. You can also [subscribe via RSS](/blog/index.xml).
+
+Some familiar faces needed a bit more room this year. **Tele2** ([AS1257](https://www.peeringdb.com/asn/1257)) doubled its capacity to 200G by adding a second 100G port. **[Skhron](/blog/skhron-100g/)** ([AS215467](https://www.peeringdb.com/asn/215467)) upgraded to 100G and **[Hurricane Electric](/blog/hurricane-electric-400g/)** ([AS6939](https://www.peeringdb.com/asn/6939)) went from 100G to 400G.
+
+Here are a few of the networks we welcomed in Stockholm this year.
+
+- **Meta** ([AS32934](https://www.peeringdb.com/asn/32934)) joined with 400G.
+- **[Embark Studios](https://www.embark-studios.com/)** ([AS58317](https://www.peeringdb.com/asn/58317)) joined with 100G. If you’ve played *THE FINALS* or *ARC Raiders*, you’ll know their work.
+- **OVHcloud** ([AS16276](https://www.peeringdb.com/asn/16276)), **HostUp** ([AS214640](https://www.peeringdb.com/asn/214640)), **Veesp** ([AS42532](https://www.peeringdb.com/asn/42532)), **BeMyLink** ([AS62255](https://www.peeringdb.com/asn/62255)) and **NETCOIL** ([AS210483](https://www.peeringdb.com/asn/210483)) each connected at 100G.
+- **ONEZEROTEL** ([AS218973](https://www.peeringdb.com/asn/218973)) joined with 40G and **Compute, Inc.** ([AS219070](https://www.peeringdb.com/asn/219070)) with 10G.
+- **FYX** ([AS217723](https://www.peeringdb.com/asn/217723)) connected at Riverlake with **800 Gbit/s** of total capacity.
+
+## The numbers
+
+We measure peering traffic by adding up the bits arriving on member ports across all three exchanges. We count the traffic once, as it comes in.
+
+On December 8 at 21:36, our one-hour rolling average reached **382.6 Gbit/s**. That’s **59% higher** than the 240 Gbit/s we reported last December.
+
+{{< chart src="peering-traffic.png" alt="The two highest daily peaks from January 1 to June 21 were 366.0 Gbit/s on May 12 and 358.4 Gbit/s on April 14. From September 20 to December 30, they were 382.6 Gbit/s on December 8 and 354.8 Gbit/s on December 9." caption="The markers show the two highest daily peaks in each period. Across both periods, May 12 ranked second on peering ports at 366.0 Gbit/s." >}}
+
+What happens if we count all the ports? A packet arriving at Riverlake and leaving at another site can also pass through several of our own switches. Each time it enters a switch, it counts towards this next graph.
+
+Across all ports, including our internal links, we reached **1,226.3 Gbit/s** on December 8. That’s up **79%** from last year’s 684 Gbit/s.
+
+{{< chart src="total-traffic.png" alt="The two highest daily peaks from January 1 to June 21 were 1,058.0 Gbit/s on May 12 and 1,047.2 Gbit/s on April 14. From September 20 to December 30, they were 1,226.3 Gbit/s on December 8 and 1,155.1 Gbit/s on December 9." caption="Counting all ports, including internal links, December 9 ranked second across both periods at 1,155.1 Gbit/s." >}}
+
+{{< chart src="december-8.png" alt="On December 8, traffic across all ports peaked at 21:27:30 and peering traffic peaked at 21:36 Stockholm time." caption="A closer look at December 8. The two peaks were eight and a half minutes apart." >}}
+
+## Apparently, the internet likes Tuesdays
+
+When we ranked the days in those two periods by their highest one-hour average on peering ports, something about the top three caught our eye.
+
+- **Tuesday, April 14** — 358.4 Gbit/s
+- **Tuesday, May 12** — 366.0 Gbit/s
+- **Tuesday, December 8** — 382.6 Gbit/s
+
+All three fell on the **second Tuesday of the month**. If you look after Windows machines, you may already have [those Tuesdays marked in your calendar](https://learn.microsoft.com/en-us/windows/deployment/update/release-cycle).
+
+Did Patch Tuesday do it? The port counters can’t tell us. We’ll be watching on January 12.
+
+We like Tuesdays too. Across our two GitHub boards, **74%** of this year’s ticket closures fell on a Tuesday. That one’s easier to explain. We meet every other Tuesday.
+
+## What went through SONIX over Christmas?
+
+How often did we beat last December’s **240 Gbit/s** peering record this December? **Every single day** from December 1 to 29. Even Christmas Eve, the quietest of those days, peaked at **254.5 Gbit/s**.
+
+{{< chart src="december-peaks.png" alt="All 29 daily peering peaks exceeded the 2025 record of 240 Gbit/s. December 8 was highest at 382.6 Gbit/s and Christmas Eve lowest at 254.5 Gbit/s." caption="The highest rolling one-hour average on our peering ports for each full day in December so far, Stockholm time." >}}
+
+From December 17 at 00:00 UTC to December 30 at 17:00 UTC, our sFlow collector recorded **282 million samples** of incoming traffic where we could identify a member at both ends.
+
+After accounting for the sampling rate, that works out to an estimated **31.6 petabytes**. IPv6 accounted for **5.2%** of those bytes. Christmas Eve was the quietest full day in the sample, and we still saw an estimated **2.21 petabytes**.
+
+{{< chart src="christmas.png" alt="Estimated traffic ranged from 2.21 to 2.51 petabytes per full day. IPv6 carried 5.2% of bytes overall. December 30 includes only 17 hours." caption="Daily sFlow estimates in UTC. The striped bar represents a partial day." >}}
+
+How close did the estimate come? Adding up the hourly readings from our peering port counters over the same period gave us **29.7 petabytes**. The sFlow estimate came in about 6.5% higher.
+
+### Can you spot Kalle Anka?
+
+At three on Christmas Eve, many Swedish families sit down to watch *Kalle Anka* (Donald Duck). We went looking for him in our traffic graphs.
+
+On one of the networks that delivers SVT Play, we saw **87% more traffic** in the 15 minutes after 15:00 than in the 15 minutes before. The previous Thursday, the increase was just **1%**. Traffic fell sharply as [SVT’s live broadcast](https://www.svt.se/kontakt/kalle-anka-pa-julafton) ended at 16:10.
+
+{{< chart src="christmas-eve.png" alt="Traffic from one content delivery network nearly doubled around 15:00 on Christmas Eve and dropped sharply around 16:10. The previous Thursday showed no comparable rise." caption="The shaded area marks the SVT Play broadcast. Each line shows the change from that afternoon’s 14:45–15:00 average, Stockholm time." >}}
+
+That network carries other services too, so we can’t tell how much of the traffic was Kalle’s. But he does have excellent timing.
+
+## Behind the scenes
+
+A connection announcement usually fits in one sentence. Getting there takes a few more emails. We agree on optics, arrange the cross-connect, check the light levels at both ends and test the port before moving it onto the peering network. Then we get to sign off with a well-earned *Happy peering!*
+
+We completed [seven maintenance windows](https://status.sonix.network/history) this year.
+
+- In February, we moved services in stages, including [IXP Manager](https://status.sonix.network/incidents/48rg40ft8kr5) and the [Kista Gate point of presence](https://status.sonix.network/incidents/wrymtrswlrqg).
+- In April and May, we worked on [inter-site capacity at City Hosting](https://status.sonix.network/incidents/mrpd2zcb8lw6) and backbone links at [Digital Realty and Equinix SK1](https://status.sonix.network/incidents/cj75cv6szrdh) and [Equinix SK2](https://status.sonix.network/incidents/3h34wk52gwcp).
+- In October, we [reconfigured hardware and worked on transport at Riverlake and SK2](https://status.sonix.network/incidents/37fqqwnbqdbd). We also carried out [emergency security maintenance on IXP Manager](https://status.sonix.network/incidents/2g517w4c47kz).
+
+We had two incidents in Stockholm in April. On [April 15](https://status.sonix.network/incidents/tbj0t06yy2w4), intermittent connectivity affected BGP sessions to the route server. The exchange continued to forward traffic. We replaced the affected optical modules and restored normal operation.
+
+On [April 22](https://status.sonix.network/incidents/f2gbfzff6f13), the backbone link between Equinix SK1 and Digital Realty repeatedly went down and came back up, causing a partial outage. The link remained stable after we replaced the optics.
+
+## What’s next?
+
+We’d love to see more local networks exchanging traffic in Gothenburg and Malmö in 2027. If you know a network that could make good use of a free port in any of our three cities, please [send them our way](/join/).
+
+We’re always grateful for [equipment donations](/donate/).
+
+## Acknowledgements
+
+Thank you to our sponsors [Obenet](https://obe.net/), [31173 Services](https://www.31173.se/), [City Hosting](https://cityhosting.se/en/) and [GetGeek](https://getgeek.se/).
+
+To everyone who donated equipment, answered a late-night message, patched a fibre or spent a maintenance window with us, thank you. And to all our members, thanks for trusting us with your traffic.
+
+Gott nytt år!
+
+**The SONIX Team 🌀**

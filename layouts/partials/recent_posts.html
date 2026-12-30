@@ -1,0 +1,20 @@
+{{ if and .Site.Params.showBlogLinks .Site.Params.recent_posts.enable }}
+  {{ with .Site.GetPage "/blog" }}
+    {{ $blog := . }}
+    {{ with first 2 .RegularPages.ByDate.Reverse }}
+      <section id="latest-posts" class="blog background-white" data-season="{{ site.Params.seasonalTheme }}">
+        <div class="container">
+          <div class="heading text-center">
+            <h2>{{ site.Params.recent_posts.title }}</h2>
+          </div>
+          <div class="blog-grid">
+            {{ range . }}
+              {{ partial "blog-card.html" . }}
+            {{ end }}
+          </div>
+          <p class="blog-footer"><a class="btn btn-template-main" href="{{ $blog.RelPermalink }}">View all posts →</a></p>
+        </div>
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

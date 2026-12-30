@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <header id="heading-breadcrumbs" class="blog-heading">
+    <div class="container">
+      <a href="{{ (.Site.GetPage "/blog").RelPermalink }}">← All posts</a>
+      <h1>{{ .Title }}</h1>
+    </div>
+  </header>
+  <div id="content" class="container blog-article">
+    {{ range .Pages.ByTitle }}
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      <ul>
+        {{ range .RegularPages.ByDate.Reverse }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ partial "blog-date.html" . }}</li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </div>
+{{ end }}
