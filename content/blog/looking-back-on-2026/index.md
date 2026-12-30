@@ -17,7 +17,7 @@ On April 1, we did the maths on a [500% increase in our monthly port fee](/blog/
 
 In [last year’s review](/blog/looking-back-on-2025/), we were taking sign-ups for our next point of presence at [Obenet Riverlake](https://www.peeringdb.com/fac/16189) in Älvsjö. Today, **16 networks** peer there, with **2.72 Tbit/s** of connected capacity between them.
 
-- **200G peering ports** are an unusual sight at SONIX. **Blu Networks** ([AS203909](https://www.peeringdb.com/asn/203909)) became our first member to use one this year. They now have two at Riverlake.
+- **Blu Networks** ([AS203909](https://www.peeringdb.com/asn/203909)) became our first member to use **200G peering ports**. They now have two at Riverlake, giving them **400 Gbit/s** in total.
 - We’re up from five to **eight 400G peering ports** across SONIX.
 - **15 members** have more than **100 Gbit/s** of combined peering capacity across our three cities. Three of them exceed **400 Gbit/s**.
 - **14 networks** on our current [member list](/members/) joined us in 2026.
@@ -45,6 +45,8 @@ Here’s who’s above 100 Gbit/s when we add up each member’s active peering 
 - **400 Gbit/s** — Blu Networks, Edgevana, Hurricane Electric, Meta and r0cket.cloud
 - **200 Gbit/s** — Baffin Bay Networks, ELASTX, GlobalConnect, Tele2 and Teleservice
 - **110 Gbit/s** — Ansluten and Cloudflare
+
+How unusual is 200G? It wasn’t even on the menu in our version of IXP Manager. Our December 30 export lists Blu’s two ports as 100G each. For both the list above and the Riverlake total, we used their actual speeds of **2 × 200G**. We’ve got a patch ready to add the missing option.
 
 ## How does 10 Tbit/s compare?
 
