@@ -78,13 +78,15 @@ On December 8 at 21:36, our one-hour rolling average reached **382.6 Gbit/s**. T
 
 {{< chart src="peering-traffic.png" alt="The two highest daily peaks from January 1 to June 21 were 366.0 Gbit/s on May 12 and 358.4 Gbit/s on April 14. From September 20 to December 30, they were 382.6 Gbit/s on December 8 and 354.8 Gbit/s on December 9." caption="The markers show the two highest daily peaks in each period. Across both periods, May 12 ranked second on peering ports at 366.0 Gbit/s." >}}
 
-What happens if we count all the ports? A packet arriving at Riverlake and leaving at another site can also pass through several of our own switches. Each time it enters a switch, it counts towards this next graph.
+What happens if we include the links between our switches? A packet arriving at Riverlake and leaving at another site can pass through several switches along the way. We count it each time it enters a physical port. When several ports form a bundle, we leave out the bundle’s shared counter to avoid counting the same traffic twice.
 
-Across all ports, including our internal links, we reached **1,226.3 Gbit/s** on December 8. That’s up **79%** from last year’s 684 Gbit/s.
+On December 8 at 21:27:45, the rolling one-hour average across all our physical ports edged past **1 Tbit/s**, reaching **1,003.0 Gbit/s**.
 
-{{< chart src="total-traffic.png" alt="The two highest daily peaks from January 1 to June 21 were 1,058.0 Gbit/s on May 12 and 1,047.2 Gbit/s on April 14. From September 20 to December 30, they were 1,226.3 Gbit/s on December 8 and 1,155.1 Gbit/s on December 9." caption="Counting all ports, including internal links, December 9 ranked second across both periods at 1,155.1 Gbit/s." >}}
+The figure in [last year’s review](/blog/looking-back-on-2025/) included those shared counters. We went back to December 10, 2025 and recalculated the peak using physical ports alone. That gave us **470.5 Gbit/s**, putting this December’s peak **113% higher**.
 
-{{< chart src="december-8.png" alt="On December 8, traffic across all ports peaked at 21:27:30 and peering traffic peaked at 21:36 Stockholm time." caption="A closer look at December 8. The two peaks were eight and a half minutes apart." >}}
+{{< chart src="total-traffic.png" alt="The two highest daily peaks on physical ports from January 1 to June 21 were 812.5 Gbit/s on May 12 and 803.2 Gbit/s on April 14. From September 20 to December 30, they were 1,003.0 Gbit/s on December 8 and 973.7 Gbit/s on December 9." caption="Across all physical ports, including internal links, December 9 ranked second overall at 973.7 Gbit/s." >}}
+
+{{< chart src="december-8.png" alt="On December 8, traffic across all physical ports peaked at 1,003.0 Gbit/s at 21:27:45. Peering traffic peaked at 382.6 Gbit/s at 21:36 Stockholm time." caption="The two peaks on December 8 were eight minutes and 15 seconds apart." >}}
 
 ## Apparently, the internet likes Tuesdays
 
@@ -113,6 +115,8 @@ After accounting for the sampling rate, that works out to an estimated **31.6 pe
 {{< chart src="christmas.png" alt="Estimated traffic ranged from 2.21 to 2.51 petabytes per full day. IPv6 carried 5.2% of bytes overall. December 30 includes only 17 hours." caption="Daily sFlow estimates in UTC. The striped bar represents a partial day." >}}
 
 How close did the estimate come? Adding up the hourly readings from our peering port counters over the same period gave us **29.7 petabytes**. The sFlow estimate came in about 6.5% higher.
+
+Even on Christmas Eve, the internet was busy socialising. In our 19.1 million sFlow samples from December 24 (UTC), we saw **87 networks** exchange traffic in **1,121 distinct pairs**. On average, each network exchanged traffic with **26 others**. That’s quite a Christmas gathering!
 
 ### Can you spot Kalle Anka?
 
