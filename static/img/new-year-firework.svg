@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -180 360 360">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#fffdec"/>
+      <stop offset=".08" stop-color="#ffdf91" stop-opacity=".85"/>
+      <stop offset=".26" stop-color="#ffb448" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#ff9529" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="0" x2="130">
+      <stop stop-color="#ffce72" stop-opacity=".12"/>
+      <stop offset=".55" stop-color="#ffb84d" stop-opacity=".72"/>
+      <stop offset=".9" stop-color="#ffdf84"/>
+      <stop offset="1" stop-color="#fffae1"/>
+    </linearGradient>
+    <g id="spark">
+      <circle r="9" fill="url(#glow)"/>
+      <circle r="1.7" fill="#ffffec"/>
+    </g>
+    <g id="rays">
+      <path d="M4 0Q82 -5 144 0Q81 -2 4 0M3 2Q72 10 119 23Q68 12 3 2M0 0Q71 18 98 29Q68 19 0 0M3 1Q80 25 139 58Q80 28 3 1M5 3Q64 33 99 55Q59 33 5 3M5 3Q53 32 102 73Q62 44 5 3" fill="url(#trail)"/>
+      <path d="M88 7l37 4m-10 23 10 3M61 35l23 13M107 74l15 12" fill="none" stroke="#ffd274" stroke-linecap="round" stroke-dasharray=".8 4 2 6" stroke-width="1.6"/>
+      <use href="#spark" x="144"/>
+      <use href="#spark" x="119" y="23"/>
+      <use href="#spark" x="102" y="73"/>
+      <path fill="#fff3ba" d="M139 50q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8"/>
+    </g>
+    <g id="pair">
+      <use href="#rays"/>
+      <use href="#rays" transform="rotate(45) scale(.9)"/>
+    </g>
+    <g id="burst">
+      <use href="#pair"/>
+      <use href="#pair" transform="rotate(90)"/>
+      <use href="#pair" transform="rotate(180)"/>
+      <use href="#pair" transform="rotate(270)"/>
+    </g>
+    <g id="embers" fill="#ffdd91">
+      <circle cx="158" cy="27" r="1.6"/>
+      <circle cx="134" cy="-35" r="1"/>
+      <circle cx="115" cy="85" r="1.5"/>
+      <circle cx="76" cy="-80" r="1.4"/>
+      <circle cx="152" cy="-56" r="1.8"/>
+      <circle cx="74" cy="51" r="1.1"/>
+      <circle cx="133" cy="10" r="1.3"/>
+      <circle cx="162" cy="-14" r=".9"/>
+    </g>
+  </defs>
+  <circle r="170" fill="url(#glow)"/>
+  <use href="#burst"/>
+  <use href="#burst" transform="rotate(6) scale(.61)" opacity=".85"/>
+  <use href="#embers"/>
+  <use href="#embers" transform="rotate(74)"/>
+  <use href="#embers" transform="rotate(148)"/>
+  <use href="#embers" transform="rotate(216)"/>
+  <use href="#embers" transform="rotate(283)"/>
+  <circle r="55" fill="url(#glow)"/>
+</svg>

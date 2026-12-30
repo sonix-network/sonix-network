@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 760">
+  <defs>
+    <path id="star" d="M0-9Q1-1 7 0 1 1 0 9-1 1-7 0-1-1 0-9"/>
+  </defs>
+
+  <g stroke-linecap="round">
+    <path stroke="#ffdb8d" stroke-width="3" d="M245 41h0M1086 65h0M1637 85h0M1833 90h0M1387 197h0M467 225h0M345 262h0M1402 284h0M58 366h0
+      M515 381h0M903 384h0M1191 392h0M1270 490h0M348 513h0M1120 543h0M540 565h0M1868 572h0M322 673h0
+      M87 683h0M65 729h0M32 741h0"/>
+    <path stroke="#eefaff" stroke-width="2.8" d="M481 51h0M43 182h0M1072 217h0M502 221h0M268 273h0M1071 357h0M1708 357h0M1243 368h0M460 389h0
+      M221 390h0M307 392h0M1519 433h0M575 451h0M1457 452h0M972 481h0M402 538h0M523 542h0M1500 542h0
+      M1294 575h0M1196 580h0M1634 648h0M1910 680h0M966 735h0M1074 749h0"/>
+    <path stroke="#ffdb8d" stroke-width="2" d="M657 7h0M1660 39h0M247 66h0M1310 70h0M920 79h0M495 111h0M1287 112h0M1793 114h0M1398 118h0
+      M509 120h0M965 128h0M1885 140h0M367 148h0M766 167h0M1431 181h0M481 183h0M1160 188h0M1185 223h0
+      M1734 226h0M993 237h0M310 240h0M1732 257h0M1261 295h0M254 322h0M894 325h0M1780 346h0M1464 354h0
+      M1900 388h0M344 390h0M235 411h0M1726 439h0M333 443h0M1512 451h0M1747 461h0M952 467h0M104 471h0
+      M588 493h0M1837 506h0M1814 507h0M403 518h0M857 527h0M445 532h0M1280 605h0M1525 607h0M1079 621h0
+      M698 633h0M1256 639h0M1788 648h0M1100 648h0M1650 655h0M820 662h0M843 669h0M1407 675h0M663 677h0
+      M1283 703h0M1617 704h0M1388 712h0M1188 728h0M707 730h0M938 736h0M1364 738h0M1289 739h0"/>
+    <path stroke="#eefaff" stroke-width="1.7" d="M1574 9h0M1662 15h0M1093 20h0M1596 22h0M1528 49h0M1197 57h0M1791 70h0M1331 91h0M688 93h0
+      M1899 109h0M1656 112h0M1099 118h0M692 126h0M1103 130h0M1206 135h0M1646 139h0M1687 152h0M320 158h0
+      M1399 165h0M1726 187h0M1560 198h0M751 200h0M1427 206h0M1485 225h0M774 230h0M792 237h0M493 237h0
+      M1280 239h0M20 240h0M381 255h0M1405 266h0M609 275h0M556 280h0M1900 282h0M1346 293h0M775 295h0
+      M729 295h0M1152 334h0M1734 339h0M1823 340h0M520 346h0M1596 347h0M348 378h0M995 395h0M1460 417h0
+      M793 423h0M601 438h0M395 443h0M448 452h0M614 452h0M1908 454h0M1467 482h0M1892 483h0M1801 484h0
+      M1792 497h0M73 502h0M380 517h0M569 523h0M1016 526h0M75 534h0M194 541h0M1071 543h0M1646 551h0
+      M199 567h0M248 567h0M222 570h0M180 571h0M1426 576h0M569 580h0M390 585h0M1816 593h0M1247 593h0
+      M1895 599h0M962 599h0M623 613h0M1601 614h0M422 622h0M883 629h0M1195 635h0M795 636h0M569 648h0
+      M1296 652h0M29 660h0M510 662h0M1750 664h0M131 665h0M1349 676h0M390 683h0M279 684h0M461 694h0
+      M369 696h0M1875 712h0M1519 725h0M1877 728h0M283 745h0"/>
+  </g>
+  <g fill="#ffdb8d" opacity=".7">
+    <use href="#star" transform="translate(1516 631) scale(0.9)"/>
+    <use href="#star" transform="translate(776 207) scale(0.96)"/>
+    <use href="#star" transform="translate(1423 62) scale(0.79)"/>
+    <use href="#star" transform="translate(191 72) scale(0.7)"/>
+    <use href="#star" transform="translate(883 199) scale(0.68)"/>
+    <use href="#star" transform="translate(1494 201) scale(0.59)"/>
+    <use href="#star" transform="translate(161 171) scale(0.44)"/>
+    <use href="#star" transform="translate(284 478) scale(0.51)"/>
+    <use href="#star" transform="translate(699 350) scale(0.51)"/>
+    <use href="#star" transform="translate(649 385) scale(0.35)"/>
+  </g>
+  <g fill="#eefaff" opacity=".7">
+    <use href="#star" transform="translate(1315 34) scale(0.87)"/>
+    <use href="#star" transform="translate(968 82) scale(1.1)"/>
+    <use href="#star" transform="translate(479 734) scale(0.57)"/>
+    <use href="#star" transform="translate(1595 272) scale(0.7)"/>
+    <use href="#star" transform="translate(734 83) scale(0.6)"/>
+    <use href="#star" transform="translate(1058 34) scale(0.59)"/>
+    <use href="#star" transform="translate(330 606) scale(0.52)"/>
+    <use href="#star" transform="translate(125 91) scale(0.49)"/>
+    <use href="#star" transform="translate(851 91) scale(0.53)"/>
+    <use href="#star" transform="translate(378 295) scale(0.5)"/>
+  </g>
+  <g fill="#ffdb8d" opacity=".7">
+    <use href="#star" transform="translate(290 237) scale(0.99)"/>
+    <use href="#star" transform="translate(1730 101) scale(0.9)"/>
+    <use href="#star" transform="translate(536 596) scale(0.72)"/>
+    <use href="#star" transform="translate(168 242) scale(0.69)"/>
+    <use href="#star" transform="translate(1085 598) scale(0.76)"/>
+    <use href="#star" transform="translate(1490 298) scale(0.73)"/>
+    <use href="#star" transform="translate(1284 272) scale(0.4)"/>
+    <use href="#star" transform="translate(885 681) scale(0.55)"/>
+    <use href="#star" transform="translate(617 474) scale(0.43)"/>
+    <use href="#star" transform="translate(827 277) scale(0.46)"/>
+  </g>
+  <g fill="#ffdb8d" opacity=".7">
+    <use href="#star" transform="translate(773 582) scale(0.85)"/>
+    <use href="#star" transform="translate(391 96) scale(0.85)"/>
+    <use href="#star" transform="translate(800 684) scale(0.63)"/>
+    <use href="#star" transform="translate(1857 209) scale(0.71)"/>
+    <use href="#star" transform="translate(146 372) scale(0.68)"/>
+    <use href="#star" transform="translate(547 739) scale(0.45)"/>
+    <use href="#star" transform="translate(1205 326) scale(0.39)"/>
+    <use href="#star" transform="translate(1831 495) scale(0.44)"/>
+    <use href="#star" transform="translate(502 491) scale(0.54)"/>
+    <use href="#star" transform="translate(418 22) scale(0.56)"/>
+  </g>
+  <g fill="#eefaff" opacity=".7">
+    <use href="#star" transform="translate(1837 400) scale(0.86)"/>
+    <use href="#star" transform="translate(1245 634) scale(0.88)"/>
+    <use href="#star" transform="translate(1671 180) scale(0.6)"/>
+    <use href="#star" transform="translate(558 324) scale(0.63)"/>
+    <use href="#star" transform="translate(1128 339) scale(0.63)"/>
+    <use href="#star" transform="translate(55 419) scale(0.57)"/>
+    <use href="#star" transform="translate(1568 738) scale(0.36)"/>
+    <use href="#star" transform="translate(1482 580) scale(0.43)"/>
+    <use href="#star" transform="translate(1247 560) scale(0.46)"/>
+    <use href="#star" transform="translate(603 669) scale(0.42)"/>
+  </g>
+  <g fill="#ffdb8d" opacity=".7">
+    <use href="#star" transform="translate(1667 582) scale(0.99)"/>
+    <use href="#star" transform="translate(709 483) scale(0.66)"/>
+    <use href="#star" transform="translate(1074 463) scale(0.7)"/>
+    <use href="#star" transform="translate(213 647) scale(0.62)"/>
+    <use href="#star" transform="translate(1379 584) scale(0.66)"/>
+    <use href="#star" transform="translate(1574 136) scale(0.36)"/>
+    <use href="#star" transform="translate(76 616) scale(0.45)"/>
+    <use href="#star" transform="translate(980 157) scale(0.54)"/>
+    <use href="#star" transform="translate(1881 744) scale(0.5)"/>
+    <use href="#star" transform="translate(780 353) scale(0.38)"/>
+  </g>
+</svg>

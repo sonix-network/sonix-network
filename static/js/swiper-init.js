@@ -1,7 +1,7 @@
 // Initialize Swiper carousels
 window.addEventListener('load', function() {
   var homepageEl = document.querySelector('.homepage-swiper');
-  if (homepageEl) {
+  if (homepageEl && homepageEl.querySelectorAll('.swiper-slide').length > 1) {
     var homeSwiper = new Swiper(homepageEl, {
       loop: true,
       autoplay: homepageEl.dataset.autoplay === 'true' ? { delay: parseInt(homepageEl.dataset.slideSpeed || 2000) } : false,

@@ -26,8 +26,6 @@
 <!-- CSS animations  -->
 <link href="{{ "css/animate.css" | relURL }}" rel="stylesheet">
 
-<link rel="stylesheet" crossorigin href="https://bluecmd.github.io/network-topology-viz/network-topology-viz.css">
-
 <!-- Theme stylesheet, if possible do not edit this stylesheet -->
 {{ with .Site.Params.style }}
   <link href="{{ "css/style" | relURL }}.{{ . }}.css" rel="stylesheet" id="theme-stylesheet">
@@ -50,10 +48,16 @@
 <link rel="shortcut icon" href="{{ "img/favicon.ico" | relURL }}" type="image/x-icon" />
 <link rel="apple-touch-icon" href="{{ "img/apple-touch-icon.png" | relURL }}" />
 
+{{ if .IsHome }}
 <!-- swiper carousel CSS -->
 <link href="{{ "css/swiper-bundle.min.css" | relURL }}" rel="stylesheet">
-{{ if .Site.Params.christmastheme }}
-<link href="{{ "css/christmas.css" | relURL }}?{{ now.Unix }}" rel="stylesheet">
+{{ end }}
+{{ $season := .Site.Params.seasonalTheme }}
+{{ if in (slice "christmas" "new-year") $season }}
+<link href="{{ printf "css/%s.css" $season | relURL }}?{{ now.Unix }}" rel="stylesheet">
+{{ end }}
+{{ if eq $season "new-year" }}
+<script defer src="{{ "js/new-year.js" | relURL }}"></script>
 {{ end }}
 
 <!-- RSS feed -->

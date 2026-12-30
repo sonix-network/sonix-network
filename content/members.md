@@ -1,5 +1,6 @@
 +++
 title = "SONIX connected members"
+type = "page"
 +++
 
 # Members
