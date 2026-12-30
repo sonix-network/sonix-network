@@ -51,8 +51,6 @@ How unusual is 200G? It wasn’t even on the menu in our version of IXP Manager.
 
 On December 30, we counted **70 exchange listings worldwide** with more than 10 Tbit/s of registered capacity in PeeringDB. Only one was in the Nordics. [SONIX Stockholm](https://www.peeringdb.com/ix/3607) ranked **1st in the Nordics, 28th in Europe and 70th worldwide**.
 
-We added up the port speeds registered under each [PeeringDB exchange ID](https://docs.peeringdb.com/api_specs/). That means [Netnod Stockholm GREEN](https://www.peeringdb.com/ix/70) and [BLUE](https://www.peeringdb.com/ix/2846), for example, count as separate exchanges in this comparison.
-
 {{< chart src="nordic-capacity.png" alt="The five largest Nordic listings by registered capacity were SONIX Stockholm at 10.09 Tbit/s, Netnod Stockholm GREEN at 9.38, Netnod Stockholm BLUE at 9.03, PITER-IX Helsinki at 5.84 and FICIX 2 Helsinki at 4.25." caption="With 87 registered networks, SONIX Stockholm ranked 4th in the Nordics and 69th in Europe by network count, and tied for 167th worldwide." >}}
 
 ## Welcome to SONIX!
