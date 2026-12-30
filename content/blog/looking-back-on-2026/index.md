@@ -39,12 +39,11 @@ We used Internet Society Pulse’s monthly snapshots for [Stockholm](https://pul
 
 How many networks does that make across Sweden? Some peer in more than one city. Counting each autonomous system number (ASN) once, our own [IXP Manager records](https://manager.sonix.network/api/v4/member-export/ixf/1.0) show **96 active peering networks**.
 
-Here’s who’s above 100 Gbit/s when we add up each member’s active peering ports across Stockholm, Gothenburg and Malmö.
+These members have at least 200 Gbit/s of combined peering capacity across Stockholm, Gothenburg and Malmö.
 
 - **Over 400 Gbit/s** — Obenet, CoreWeave and FYX
 - **400 Gbit/s** — Blu Networks, Edgevana, Hurricane Electric, Meta and r0cket.cloud
 - **200 Gbit/s** — Baffin Bay Networks, ELASTX, GlobalConnect, Tele2 and Teleservice
-- **110 Gbit/s** — Ansluten and Cloudflare
 
 How unusual is 200G? It wasn’t even on the menu in our version of IXP Manager. Our December 30 export lists Blu’s two ports as 100G each. For both the list above and the Riverlake total, we used their actual speeds of **2 × 200G**. We’ve got a patch ready to add the missing option.
 
