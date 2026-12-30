@@ -128,7 +128,7 @@ enableGitInfo = true
     githash = "N/A"
 
     style = "blue"
-    christmasTheme = true
+    seasonalTheme = "christmas"
 
     copyright = "Copyright © SONIX 2026. All rights reserved."
 

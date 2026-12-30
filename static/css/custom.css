@@ -400,6 +400,28 @@ html {
   }
 }
 
+/* Keep the speed column visible when a member's details expand. */
+@media (max-width: 420px) {
+  #members-table td, #members-table th {
+    padding-inline: 4px;
+    font-size: clamp(14px, 4vw, 16px);
+  }
+
+  #members-table td[data-label="Name"] {
+    overflow-wrap: anywhere;
+  }
+
+  .member-toggle {
+    display: block;
+    margin: 4px 0 0;
+  }
+
+  .member-details-inline div {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
 td, th {
   padding: 0.6em;
 }
@@ -410,6 +432,19 @@ table {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
   margin-bottom: 24px;
 }
+
+/* Scroll wide article tables independently of the page in every theme. */
+#content #post-content table:not(#members-table) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#post-content p > code {
+  overflow-wrap: anywhere;
+}
+
 body {
   font-size: 16px;
   font-family: "Source Sans 3", "Segoe UI", sans-serif;

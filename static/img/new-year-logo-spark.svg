@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 62">
+  <!-- The wordmark occupies 224 × 42 at (15, 16) inside the navigation link. -->
+  <g transform="translate(58 1) scale(.96)" stroke-linecap="round">
+    <path d="M24 13V5m4 10 6-7m-14 7-6-7m18 10 8-3m-24 3-8-3" stroke="#ffda8b" stroke-width="2"/>
+    <path d="m16 4 3 5m13-5-3 5m6 5 5-4m-27 4-5-4" stroke="#e9a932" stroke-width="1.6"/>
+    <path fill="#fff1bc" d="M10 1q0 4 4 4-4 0-4 4 0-4-4-4 4 0 4-4m28 0q0 4 4 4-4 0-4 4 0-4-4-4 4 0 4-4"/>
+    <g fill="#e9a932">
+      <circle cx="24" cy="1.5" r="1.5"/>
+      <circle cx="4" cy="14" r="1.6"/>
+      <circle cx="44" cy="14" r="1.6"/>
+      <circle cx="24" cy="17" r="2.2"/>
+    </g>
+  </g>
+</svg>

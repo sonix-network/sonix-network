@@ -2,11 +2,15 @@
 {{ if gt (len hugo.Data.carousel) 0 }}
 <section>
     <div class="home-carousel">
+        {{ $season := .Site.Params.seasonalTheme }}
         {{ $valid_video := print "static/img/banner.mp4" | fileExists }}
         {{ if $valid_video }}
         <video playsinline autoplay muted loop>
             <source src="img/banner.mp4" type="video/webm">
         </video>
+        {{ end }}
+        {{ if eq $season "new-year" }}
+        <div class="new-year-fireworks" aria-hidden="true"></div>
         {{ end }}
         <div class="container">
             <div class="homepage-swiper swiper"
@@ -19,8 +23,10 @@
                         <div class="row">
                             <div class="container-fluid">
                                 <div class="text-box">
-                                    {{ if $.Site.Params.christmastheme }}
+                                    {{ if eq $season "christmas" }}
                                     <p class="christmas-greeting">God jul from SONIX</p>
+                                    {{ else if eq $season "new-year" }}
+                                    <p class="new-year-greeting">Gott nytt år from SONIX</p>
                                     {{ end }}
                                     <h1>{{ .title | safeHTML }}</h1>
                                     <h2>{{ .description | safeHTML }}</h2>
