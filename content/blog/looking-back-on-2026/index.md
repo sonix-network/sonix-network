@@ -40,7 +40,7 @@ In Stockholm, the number of networks registered at the exchange in PeeringDB gre
 
 {{< chart src="regions.png" alt="Gothenburg held steady at 370 Gbit/s and seven networks in 2026. Malmö ended the period with seven networks and 430 Gbit/s." caption="Gothenburg and Malmö over the past four years." >}}
 
-We used Internet Society Pulse’s monthly snapshots for [Stockholm](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1019/), [Gothenburg](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1064/) and [Malmö](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1305/) and took a fresh reading from PeeringDB on December 30. These figures depend on networks keeping their registrations up to date.
+We used Internet Society Pulse’s monthly snapshots for [Stockholm](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1019/), [Gothenburg](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1064/) and [Malmö](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1305/) and took a fresh reading from PeeringDB on December 30.
 
 How many networks does that make across Sweden? Some peer in more than one city. Counting each autonomous system number (ASN) once, our own [IXP Manager records](https://manager.sonix.network/api/v4/member-export/ixf/1.0) show **96 active peering networks**.
 
