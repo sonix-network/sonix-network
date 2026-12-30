@@ -30,8 +30,8 @@ posts on the homepage.
 The default is `false`. Preview the links with `HUGO_PARAMS_SHOWBLOGLINKS=true make run`.
 
 This setting only controls navigation. The archive at `/blog/`, individual
-articles, topic pages and RSS feeds remain public and discoverable through
-the sitemap. Use `draft = true` on articles that are not ready to publish.
+articles and topics at `/blog/tags/` remain in the sitemap. RSS feeds
+also remain public. Use `draft = true` on articles that are not ready to publish.
 
 ## Publishing a blog post
 
@@ -55,6 +55,9 @@ Use `Connections` for new members, `Upgrades` for port upgrades, `Network news`
 for facilities and technical updates, `Community` for other announcements and
 `Year in review` for the annual recap. Hugo builds a filter, a paginated
 archive and an RSS feed for each tag. Posts can have multiple tags.
+For example, the Connections archive lives at `/blog/tags/connections/`
+and its feed at `/blog/tags/connections/index.xml`. Old `/tags/` pages
+redirect to the corresponding archives, and old feed URLs still serve RSS.
 
 For a logo, set `logo_background = "#fff"` to match the image background
 and show the whole logo. If an announcement has no image, omit `banner_alt`

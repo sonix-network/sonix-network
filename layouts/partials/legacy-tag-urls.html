@@ -1,0 +1,23 @@
+{{/* GitHub Pages serves static files. Reuse Hugo's alias and RSS templates
+     so old bookmarks and feed subscriptions follow the blog's tag archives. */}}
+{{- $path := strings.TrimPrefix "/blog/" (urls.Parse .canonical).Path -}}
+{{- $redirect := partial "legacy-tag-redirect.html" .canonical -}}
+{{- (resources.FromString (path.Join $path "index.html") $redirect).Publish -}}
+{{- if eq .canonical .page.Permalink -}}
+  {{- if eq .page.Kind "term" -}}
+    {{- (resources.FromString (path.Join $path "page/1/index.html") $redirect).Publish -}}
+  {{- end -}}
+  {{- $feed := partial "legacy-tag-feed.xml" .page -}}
+  {{/* Resources skip Hugo's usual conversion of links in RSS summaries to absolute URLs. */}}
+  {{- $feed = replaceRE `(href|src)=&#34;/([^/])` (printf `${1}=&#34;%s${2}` site.BaseURL) $feed -}}
+  {{- (resources.FromString (path.Join $path "index.xml") $feed).Publish -}}
+{{- end -}}
+
+{{- define "_partials/legacy-tag-redirect.html" -}}
+  {{- $link := dict "Rel" "canonical" "Permalink" . -}}
+  {{- template "alias.html" (dict "Permalink" . "OutputFormats" (dict "Canonical" $link)) -}}
+{{- end -}}
+
+{{- define "_partials/legacy-tag-feed.xml" -}}
+  {{- template "rss.xml" . -}}
+{{- end -}}

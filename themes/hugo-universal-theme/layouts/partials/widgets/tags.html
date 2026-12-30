@@ -10,9 +10,9 @@
     <div class="panel-body">
         <ul class="tag-cloud">
             {{ $current := . }}
-            {{ range $name, $items := .Site.Taxonomies.tags }}
-            <li {{ if eq $current.RelPermalink (printf "%s/%s/" ("tags" | relLangURL) ($name | urlize | lower)) }}class="active"{{ end }}>
-                <a href="{{ "tags/" | relLangURL }}{{ $name | urlize | lower }}"><i class="fas fa-tags"></i> {{ $name }}</a>
+            {{ range .Site.Taxonomies.tags.Alphabetical }}
+            <li{{ if eq $current.RelPermalink .Page.RelPermalink }} class="active"{{ end }}>
+                <a href="{{ .Page.RelPermalink }}"><i class="fas fa-tags"></i> {{ .Page.LinkTitle }}</a>
             </li>
             {{ end }}
         </ul>

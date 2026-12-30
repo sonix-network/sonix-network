@@ -70,6 +70,9 @@
 {{ if in (slice "section" "term") .Kind }}
   {{ $canonical = (.Paginate .RegularPages.ByDate.Reverse).URL | absURL }}
 {{ end }}
+{{ if and (eq .Section "tags") (strings.HasPrefix .RelPermalink "/blog/tags/") }}
+  {{ partial "legacy-tag-urls.html" (dict "page" . "canonical" $canonical) }}
+{{ end }}
 <link rel="canonical" href="{{ $canonical }}">
 {{ $archive := cond .IsPage .CurrentSection . }}
 {{ with $archive.OutputFormats.Get "RSS" }}

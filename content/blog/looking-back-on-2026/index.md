@@ -56,7 +56,7 @@ We added up the port speeds registered under each [PeeringDB exchange ID](https:
 
 ## Welcome to SONIX!
 
-We’ve launched the [SONIX blog](/blog/)! You can now browse [connection announcements](/tags/connections/) and past year-end reviews from [LinkedIn](https://www.linkedin.com/company/sonix-network/) right here on our website. You can also [subscribe via RSS](/blog/index.xml).
+We’ve launched the [SONIX blog](/blog/)! You can now browse [connection announcements](/blog/tags/connections/) and past year-end reviews from [LinkedIn](https://www.linkedin.com/company/sonix-network/) right here on our website. You can also [subscribe via RSS](/blog/index.xml).
 
 Some familiar faces needed a bit more room this year. **Tele2** ([AS1257](https://www.peeringdb.com/asn/1257)) doubled its capacity to 200G by adding a second 100G port. **[Skhron](/blog/skhron-100g/)** ([AS215467](https://www.peeringdb.com/asn/215467)) upgraded to 100G and **[Hurricane Electric](/blog/hurricane-electric-400g/)** ([AS6939](https://www.peeringdb.com/asn/6939)) went from 100G to 400G.
 
