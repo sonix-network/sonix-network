@@ -9,16 +9,21 @@ banner_alt = "Gold SONIX wordmark and “Looking back on 2026” above strands o
 
 Just in time for Christmas, [SONIX Stockholm](https://www.peeringdb.com/ix/3607) passed **10 Tbit/s of connected capacity**.
 
-We added 3.5 Tbit/s in Stockholm this year alone. For a bit of perspective, that’s more than we had in all of Stockholm [two years ago](/blog/growing-all-across-sweden/).
+We added 3.5 Tbit/s in Stockholm this year alone. For a bit of perspective, that’s more than we had in all of Stockholm two years ago.
 
 On April 1, we did the maths on a [500% increase in our monthly port fee](/blog/monthly-fee-adjustment/). The new price would be **[0 SEK per month](/faq/#how-much-does-a-port-cost)**. That price still stands.
 
+In [our 2024 review](/blog/growing-all-across-sweden/#the-recap), we celebrated connecting our first 400G member. In [2025](/blog/looking-back-on-2025/#the-recap), we wrote that five ports might put us first in the world for free 400G peering. So we checked again.
+
+On December 30, [peering.exposed](https://peering.exposed/) listed 30 monthly prices for a 400G port. The median was about **€2,700**. Just three exchanges listed **€0**, and SONIX Stockholm was the only one in the Nordics.
+
+According to the three exchanges’ public IX-F member lists, [SONIX Stockholm](https://ixreport.com/ix/3607/#fees) led with **eight active 400G peering ports**, up **60%** in a year. [Frys-IX](https://ixreport.com/ix/3512/#fees) had **six** and [GigaPIX](https://ixreport.com/ix/72/#fees) had **one**.
+
 ## The recap
 
-In [last year’s review](/blog/looking-back-on-2025/), we were taking sign-ups for our next point of presence at [Obenet Riverlake](https://www.peeringdb.com/fac/16189) in Älvsjö. Today, **16 networks** peer there, with **2.72 Tbit/s** of connected capacity between them.
+At the end of 2025, we were taking sign-ups for our next point of presence at [Obenet Riverlake](https://www.peeringdb.com/fac/16189) in Älvsjö. Today, **16 networks** peer there, with **2.72 Tbit/s** of connected capacity between them.
 
 - **Blu Networks** ([AS203909](https://www.peeringdb.com/asn/203909)) became our first member to use **200G peering ports**. They now have two at Riverlake, giving them **400 Gbit/s** in total.
-- We’re up from five to **eight 400G peering ports** across SONIX.
 - **15 members** have more than **100 Gbit/s** of combined peering capacity across our three cities. Three of them exceed **400 Gbit/s**.
 - **14 networks** on our current [member list](/members/) joined us in 2026.
 - On December 8, incoming traffic on our peering ports averaged **382.6 Gbit/s** over a full hour.
