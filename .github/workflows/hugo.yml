@@ -53,10 +53,7 @@ jobs:
           TZ: Etc/UTC
         run: |
           env HUGO_PARAMS_githash="$(git describe --match=NeVeRmAtCh --always --abbrev=8 --dirty)" \
-            hugo \
-              --gc \
-              --minify \
-              --baseURL "${{ steps.pages.outputs.base_url }}/"
+            hugo --gc --minify
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
