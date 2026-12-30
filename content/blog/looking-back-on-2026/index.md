@@ -23,7 +23,7 @@ In [last year’s review](/blog/looking-back-on-2025/), we were taking sign-ups 
 - **14 networks** on our current [member list](/members/) joined us in 2026.
 - On December 8, incoming traffic on our peering ports averaged **382.6 Gbit/s** over a full hour.
 
-Our traffic figures run through **December 30 at 18:00 Stockholm time**. There’s still time for someone to make us redraw the graphs.
+Our traffic figures run through **December 30 at 22:00 Stockholm time** (21:00 UTC). There’s still time for someone to make us redraw the graphs.
 
 ## Growth across Sweden
 
@@ -108,13 +108,13 @@ How often did we beat last December’s **240 Gbit/s** peering record this Decem
 
 {{< chart src="december-peaks.png" alt="All 29 daily peering peaks exceeded the 2025 record of 240 Gbit/s. December 8 was highest at 382.6 Gbit/s and Christmas Eve lowest at 254.5 Gbit/s." caption="The highest rolling one-hour average on our peering ports for each full day in December so far, Stockholm time." >}}
 
-From December 17 at 00:00 UTC to December 30 at 17:00 UTC, our sFlow collector recorded **282 million samples** of incoming traffic where we could identify a member at both ends.
+From December 17 at 00:00 UTC to December 30 at 21:00 UTC, our sFlow collector recorded **287 million samples** of incoming traffic where we could identify a member at both ends.
 
-After accounting for the sampling rate, that works out to an estimated **31.6 petabytes**. IPv6 accounted for **5.2%** of those bytes. Christmas Eve was the quietest full day in the sample, and we still saw an estimated **2.21 petabytes**.
+After accounting for the sampling rate, that works out to an estimated **32.2 petabytes**. IPv6 accounted for **5.2%** of those bytes. Christmas Eve was the quietest full day in the sample, and we still saw an estimated **2.21 petabytes**.
 
-{{< chart src="christmas.png" alt="Estimated traffic ranged from 2.21 to 2.51 petabytes per full day. IPv6 carried 5.2% of bytes overall. December 30 includes only 17 hours." caption="Daily sFlow estimates in UTC. The striped bar represents a partial day." >}}
+{{< chart src="christmas.png" alt="Estimated traffic ranged from 2.21 to 2.51 petabytes per full day. IPv6 carried 5.2% of bytes overall. December 30 includes 21 hours." caption="Daily sFlow estimates in UTC. The striped bar represents a partial day." >}}
 
-How close did the estimate come? Adding up the hourly readings from our peering port counters over the same period gave us **29.7 petabytes**. The sFlow estimate came in about 6.5% higher.
+How close did the estimate come? Adding up the hourly readings from our peering port counters over the same period gave us **30.2 petabytes**. The sFlow estimate came in about 6.4% higher.
 
 Even on Christmas Eve, the internet was busy socialising. In our 19.1 million sFlow samples from December 24 (UTC), we saw **87 networks** exchange traffic in **1,121 distinct pairs**. On average, each network exchanged traffic with **26 others**. That’s quite a Christmas gathering!
 
