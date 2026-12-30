@@ -151,8 +151,15 @@ enableGitInfo = true
     contact_url = "/contact"
 
     disqusShortname = ""
-[permalinks]
+
+[permalinks.page]
     posts = "/posts/:year/:month/:day/:contentbasename/"
+
+[permalinks.taxonomy]
+    tags = "/blog/tags/"
+
+[permalinks.term]
+    tags = "/blog/tags/:slug/"
 
 [params.topbar]
     enable = false
