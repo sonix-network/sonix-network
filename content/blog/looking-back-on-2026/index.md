@@ -11,13 +11,11 @@ Just in time for Christmas, [SONIX Stockholm](https://www.peeringdb.com/ix/3607)
 
 We added 3.5 Tbit/s in Stockholm this year alone. For a bit of perspective, that’s more than we had in all of Stockholm two years ago.
 
+In [our 2024 review](/blog/growing-all-across-sweden/#the-recap), we celebrated connecting our first 400G member. In [2025](/blog/looking-back-on-2025/#the-recap), we wrote that five ports might put us first in the world for free 400G peering. [SONIX Stockholm](https://ixreport.com/ix/3607/#fees) now has **eight active 400G peering ports**, up **60%** in a year.
+
+What would you expect to pay for a 400G port? When we checked [peering.exposed](https://peering.exposed/) on December 30, the median across 30 listings was about **€2,700 a month**. Of the three exchanges that listed **€0**, we were the only one in the Nordics.
+
 On April 1, we did the maths on a [500% increase in our monthly port fee](/blog/monthly-fee-adjustment/). The new price would be **[0 SEK per month](/faq/#how-much-does-a-port-cost)**. That price still stands.
-
-In [our 2024 review](/blog/growing-all-across-sweden/#the-recap), we celebrated connecting our first 400G member. In [2025](/blog/looking-back-on-2025/#the-recap), we wrote that five ports might put us first in the world for free 400G peering. So we checked again.
-
-On December 30, [peering.exposed](https://peering.exposed/) listed 30 monthly prices for a 400G port. The median was about **€2,700**. Just three exchanges listed **€0**, and SONIX Stockholm was the only one in the Nordics.
-
-[SONIX Stockholm](https://ixreport.com/ix/3607/#fees) now has **eight active 400G peering ports**, up **60%** in a year.
 
 ## The recap
 
