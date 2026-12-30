@@ -17,7 +17,7 @@ In [our 2024 review](/blog/growing-all-across-sweden/#the-recap), we celebrated 
 
 On December 30, [peering.exposed](https://peering.exposed/) listed 30 monthly prices for a 400G port. The median was about **€2,700**. Just three exchanges listed **€0**, and SONIX Stockholm was the only one in the Nordics.
 
-According to the three exchanges’ public IX-F member lists, [SONIX Stockholm](https://ixreport.com/ix/3607/#fees) led with **eight active 400G peering ports**, up **60%** in a year. [Frys-IX](https://ixreport.com/ix/3512/#fees) had **six** and [GigaPIX](https://ixreport.com/ix/72/#fees) had **one**.
+[SONIX Stockholm](https://ixreport.com/ix/3607/#fees) now has **eight active 400G peering ports**, up **60%** in a year.
 
 ## The recap
 
