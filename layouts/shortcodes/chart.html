@@ -1,0 +1,12 @@
+{{ with .Page.Resources.GetMatch (.Get "src") }}
+<figure class="blog-chart">
+  <a href="{{ .RelPermalink }}">
+    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
+         alt="{{ $.Get "alt" }}" loading="lazy" decoding="async">
+    <span class="sr-only">Open full-size chart</span>
+  </a>
+  {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{ else }}
+  {{ errorf "Missing chart %q at %s" (.Get "src") .Position }}
+{{ end }}

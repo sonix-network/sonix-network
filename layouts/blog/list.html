@@ -1,0 +1,33 @@
+{{ define "main" }}
+  {{ $blog := .Site.GetPage "/blog" }}
+  <header id="heading-breadcrumbs" class="blog-heading">
+    <div class="container">
+      <h1>{{ $blog.Title }}</h1>
+      <p>{{ $blog.Description }}</p>
+    </div>
+  </header>
+  <div id="content" class="container">
+    <nav class="blog-filters" aria-label="Filter posts by topic">
+      <a href="{{ $blog.RelPermalink }}"{{ if .IsSection }} aria-current="page"{{ end }}>All posts <span>{{ len $blog.RegularPages }}</span></a>
+      {{ range .Site.Taxonomies.tags.Alphabetical }}
+        <a href="{{ .Page.RelPermalink }}"{{ if eq $.RelPermalink .Page.RelPermalink }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }} <span>{{ .Count }}</span></a>
+      {{ end }}
+    </nav>
+    {{/* The canonical link in headers.html initializes the date-sorted pager. */}}
+    {{ $pager := .Paginator }}
+    <div class="blog-grid">
+      {{ range $pager.Pages }}
+        {{ partial "blog-card.html" . }}
+      {{ end }}
+    </div>
+    {{ if gt $pager.TotalPages 1 }}
+      <nav class="blog-nav" aria-label="Blog pages">
+        {{ with $pager.Prev }}<a href="{{ .URL }}" rel="prev">← Newer posts</a>{{ end }}
+        {{ with $pager.Next }}<a href="{{ .URL }}" rel="next">Older posts →</a>{{ end }}
+      </nav>
+    {{ end }}
+    {{ with .OutputFormats.Get "RSS" }}
+      <p class="blog-footer"><a href="{{ .RelPermalink }}"><i class="fa-solid fa-rss" aria-hidden="true"></i> Subscribe via RSS</a></p>
+    {{ end }}
+  </div>
+{{ end }}

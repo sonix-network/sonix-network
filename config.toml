@@ -92,16 +92,22 @@ enableGitInfo = true
     weight     = 5
 
 [[menu.main]]
+    name       = "Blog"
+    identifier = "menu.blog"
+    url        = "/blog/"
+    weight     = 6
+
+[[menu.main]]
     name       = "FAQ"
     identifier = "menu.faq"
     url        = "/faq/"
-    weight     = 6
+    weight     = 7
 
 [[menu.main]]
     name       = "Status"
     identifier = "menu.status"
     url        = "https://status.sonix.network"
-    weight     = 7
+    weight     = 8
 
 [[menu.main]]
     identifier = "contact"
@@ -123,12 +129,14 @@ enableGitInfo = true
 
 [params]
     author = "SONIX"
-    mainSections = []
+    mainSections = ["blog"]
     defaultDescription = "Open Internet Exchange for Everybody"
     githash = "N/A"
 
     style = "blue"
     seasonalTheme = "christmas"
+    # Show the blog in navigation, Quick Links and the homepage. Direct URLs always work.
+    showBlogLinks = false
 
     copyright = "Copyright © SONIX 2026. All rights reserved."
 
@@ -156,6 +164,7 @@ about_us = """<p>Sonix is a community-driven non-profit Internet Exchange Point 
 links = [
     { name = "Join the Network", url = "/join/" },
     { name = "Join the Community", url = "/contact/" },
+    { name = "Blog", url = "/blog/" },
     { name = "FAQ", url = "/faq/" },
     { name = "Donations", url = "/donate/" },
     { name = "Status", url = "https://status.sonix.network" }
@@ -218,7 +227,8 @@ links = [
     description = """These networks are part of the Sonix community, building a faster, more affordable, and more sustainable internet for Sweden. Learn more about our members and the different member types on our <a href="/members/">Members page</a>."""
 
 [params.recent_posts]
-    enable = false
+    enable = true
+    title = "Latest from SONIX"
 
 [params.footer.recent_posts]
     enable = false

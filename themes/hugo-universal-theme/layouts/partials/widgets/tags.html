@@ -1,4 +1,4 @@
-{{ if .Site.Params.widgets.tags }}
+{{ if and .Site.Params.widgets.tags .Site.Params.showBlogLinks }}
 {{ if isset .Site.Taxonomies "tags" }}
 {{ if not (eq (len .Site.Taxonomies.tags) 0) }}
 <div class="panel sidebar-menu">

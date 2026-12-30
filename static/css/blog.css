@@ -1,0 +1,572 @@
+.blog {
+  --post-title: #18395f;
+  --post-text: #354d65;
+  --post-link: #24599b;
+  --post-line: #ccd9e9;
+  --post-surface: #fff;
+  color: var(--post-text);
+  padding-bottom: 56px;
+}
+
+.blog[data-season="christmas"] {
+  --post-title: #12392e;
+  --post-text: #355648;
+  --post-link: #962e3b;
+  --post-line: #d6e4da;
+  --post-surface: #fffdf7;
+}
+
+.blog[data-season="new-year"] {
+  --post-title: var(--starlight);
+  --post-text: var(--moonlight);
+  --post-link: var(--champagne);
+  --post-line: #ffda8b57;
+  --post-surface: #132543;
+}
+
+/* Let the sky frame the page without putting stars behind the copy. */
+main.blog[data-season="new-year"] {
+  background:
+    var(--new-year-stars) 13% 210px / var(--star-field-size),
+    var(--new-year-stars) 82% 100% / var(--star-field-size),
+    radial-gradient(ellipse 75% 680px at top right, #462b51, transparent),
+    radial-gradient(ellipse 75% 880px at top left, #15516a, transparent),
+    linear-gradient(110deg, #102d45, var(--deep-navy) 45%, #222641);
+}
+
+.blog[data-season="new-year"] .blog-article {
+  --inset: clamp(18px, 4vw, 42px);
+  width: calc(100% - 24px);
+  max-width: calc(760px + 2 * var(--inset));
+  padding: var(--inset);
+  border: 1px solid var(--post-line);
+  border-radius: 18px;
+  background: var(--post-surface);
+  box-shadow: 0 16px 40px #02091e42;
+}
+
+.blog[data-season="new-year"] #content :is(h2, h3, h4, h5, h6) {
+  color: var(--post-title);
+}
+
+.blog[data-season="new-year"] .blog-article :is(h2, li) > a {
+  color: var(--post-link);
+}
+
+.blog[data-season="new-year"] .blog-filters a:not(:hover, :focus-visible, [aria-current]) {
+  background: var(--post-surface);
+}
+
+/* The heading shares the homepage bursts and pauses them off screen. */
+[data-season="new-year"] .blog-heading {
+  overflow: hidden;
+}
+
+[data-season="new-year"] .blog-heading .container {
+  max-width: 67%;
+  text-wrap: balance;
+}
+
+[data-season="new-year"] .blog-heading::before,
+[data-season="new-year"] .blog-heading::after {
+  left: 16%;
+  top: 50%;
+  width: min(23vw, 230px);
+}
+
+[data-season="new-year"] .blog-heading::before {
+  filter: hue-rotate(135deg);
+  animation-delay: -3.2s;
+}
+
+[data-season="new-year"] .blog-heading::after {
+  left: 84%;
+  animation-delay: -1s;
+}
+
+@media (max-width: 767px) {
+  [data-season="new-year"] #heading-breadcrumbs.blog-heading {
+    padding-top: clamp(74px, 21vw, 115px);
+  }
+
+  [data-season="new-year"] .blog-heading .container {
+    max-width: 100%;
+  }
+
+  [data-season="new-year"] .blog-heading::before,
+  [data-season="new-year"] .blog-heading::after {
+    top: clamp(36px, 10vw, 55px);
+    width: min(27vw, 134px);
+  }
+}
+
+/* The homepage keeps the seasonal section heading and divider. */
+.clients-section:has(+ #latest-posts) {
+  margin-bottom: 0;
+}
+
+#latest-posts {
+  padding-top: 32px;
+  background: #f1f6fc;
+}
+
+#latest-posts[data-season="new-year"] {
+  background: var(--new-year-stars) 15% 65% / var(--star-field-size),
+    radial-gradient(ellipse at bottom left, #154156, transparent 56%),
+    linear-gradient(120deg, var(--midnight), #20243f);
+}
+
+#latest-posts[data-season="new-year"] .btn {
+  border-color: var(--champagne);
+  color: var(--champagne);
+  background: var(--midnight);
+}
+
+#latest-posts[data-season="new-year"] .btn:is(:hover, :focus) {
+  background: var(--champagne);
+  color: var(--midnight);
+}
+
+#heading-breadcrumbs.blog-heading {
+  text-align: center;
+  padding-block: clamp(24px, 4vw, 48px);
+  font-size: 18px;
+}
+
+#heading-breadcrumbs.blog-heading h1 {
+  margin: 0 auto 12px;
+  max-width: 900px;
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: clamp(30px, 4vw, 44px);
+  text-wrap: balance;
+}
+
+.blog-heading a {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--post-link);
+  font-weight: 600;
+}
+
+[data-season="new-year"] .blog-heading a {
+  color: var(--champagne);
+}
+
+.blog-heading p {
+  margin: 0;
+}
+
+.blog-filters,
+.blog-meta,
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.blog-filters {
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.blog-filters a,
+.blog-tags a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  color: var(--post-link);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  border: 1px solid var(--post-line);
+  border-radius: 24px;
+  text-decoration: none;
+}
+
+.blog-filters a:is([aria-current], :focus-visible, :hover),
+.blog-tags a:is(:focus-visible, :hover) {
+  background: var(--post-link);
+  color: var(--post-surface);
+  border-color: var(--post-link);
+  text-decoration: none;
+}
+
+.blog-filters span {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.blog-meta {
+  justify-content: space-between;
+}
+
+.blog-tags a {
+  position: relative;
+  z-index: 1;
+  font-size: 15px;
+  padding: 4px 12px;
+}
+
+.blog-article .blog-tags {
+  margin-block: 24px;
+}
+
+.blog-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 767px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+    margin-inline: auto;
+  }
+}
+
+.blog-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--post-line);
+  border-radius: 18px;
+  background: var(--post-surface);
+  color: var(--post-text);
+  box-shadow: 0 10px 24px #102e5314;
+}
+
+.blog-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.blog-card .blog-cover,
+.blog-placeholder {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.blog-card .blog-cover-logo {
+  object-fit: contain;
+  padding: 8% 12%;
+}
+
+.blog-article .blog-cover-logo {
+  width: min(100%, 440px);
+  max-height: 200px;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.blog-placeholder {
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: clamp(32px, 5vw, 56px);
+  color: white;
+  background: linear-gradient(125deg, #102743, #175677);
+}
+
+.blog-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(18px, 2.4vw, 28px);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.blog-card time,
+.blog-nav span {
+  font-size: 14px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.blog-card :is(h2, h3) {
+  margin: 8px 0 12px;
+  font-size: clamp(23px, 2.1vw, 28px);
+  line-height: 1.2;
+}
+
+.blog-card :is(h2, h3) a {
+  color: var(--post-title);
+  text-decoration: none;
+}
+
+.blog-card :is(h2, h3) a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.blog-card-body > span {
+  margin-top: auto;
+  padding-top: 10px;
+  font-weight: 600;
+  color: var(--post-link);
+}
+
+.blog-card:is(:hover, :focus-within) {
+  border-color: var(--post-link);
+}
+
+.blog-card:is(:hover, :focus-within) .blog-card-body > span {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.blog-footer {
+  margin: 32px 0 0;
+  text-align: center;
+}
+
+.blog-footer a,
+.blog-source a,
+.blog-nav a {
+  font-weight: 600;
+  color: var(--post-link);
+}
+
+/* Long-form posts and locally hosted charts. */
+.blog-article {
+  max-width: 790px;
+  overflow-wrap: anywhere;
+  font-size: clamp(18px, 2vw, 20px);
+  line-height: 1.65;
+}
+
+.blog-article .blog-cover {
+  border-radius: 16px;
+  margin-bottom: 32px;
+}
+
+.blog-article #post-content :is(p, ul, ol) {
+  margin-bottom: 1em;
+}
+
+.blog-article li + li {
+  margin-top: .55em;
+}
+
+.blog-article :is(ul, ol) {
+  padding-left: 1.35em;
+}
+
+.blog-article h2 {
+  margin: 1.4em 0 .6em;
+  color: var(--post-title);
+}
+
+.blog-article hr {
+  margin-block: 36px;
+  border-color: var(--post-line);
+}
+
+.blog-article #post-content a {
+  color: var(--post-link);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.blog-chart {
+  margin: 32px auto;
+  text-align: center;
+}
+
+.blog-chart a {
+  display: inline-block;
+  max-width: 100%;
+  cursor: zoom-in;
+}
+
+.blog-chart img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.blog-chart figcaption,
+.blog-source {
+  font-size: 16px;
+}
+
+.blog-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  border-top: 1px solid var(--post-line);
+  margin-top: 36px;
+  padding-top: 24px;
+}
+
+.blog-nav span {
+  display: block;
+  color: var(--post-text);
+}
+
+.blog-nav [rel="next"] {
+  margin-left: auto;
+  text-align: right;
+}
+
+/* Keep long-form decorations outside the reading column and page footer. */
+/* The swirl occupies a square a quarter of the way along the wordmark. */
+.long-post {
+  overflow: clip;
+  --accent-image: url("../img/logo.svg") 25% center / auto 100% no-repeat;
+}
+
+[data-season="christmas"] .long-post {
+  --accent-image: url("../img/blog-snowflake.svg") center / contain no-repeat;
+  background: linear-gradient(90deg, #ddede3, #fffdf7 28% 72%, #e2eee8);
+}
+
+[data-season="new-year"] .long-post {
+  --accent-image: url("../img/new-year-glint.svg") center / contain no-repeat;
+}
+
+.long-post .blog-article {
+  position: relative;
+}
+
+.post-margin {
+  position: absolute;
+  inset-block: 0;
+  width: calc(50vw - 50% - 6px);
+  margin-inline: 6px;
+  overflow: clip;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Observe stationary boxes so a moving decoration cannot trigger itself. */
+.post-margin span {
+  --edge: min(40%, var(--size) * .6);
+  position: absolute;
+  width: min(72%, var(--size));
+  aspect-ratio: 1;
+  left: clamp(var(--edge), var(--x), 100% - var(--edge));
+  translate: -50% -50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-margin .in-view::before {
+    content: "";
+    display: block;
+    height: 100%;
+    background: var(--accent-image);
+    animation-duration: inherit;
+    animation-delay: inherit;
+    animation-iteration-count: infinite;
+  }
+
+  .post-margin .post-burst::before {
+    background: url("../img/new-year-firework.svg") center / contain no-repeat;
+    animation-name: new-year-firework;
+    animation-timing-function: linear;
+    opacity: .8;
+  }
+
+  .post-burst:nth-child(odd) {
+    filter: hue-rotate(135deg);
+  }
+
+  .post-margin .post-comet::before {
+    height: 2px;
+    border-radius: 100%;
+    background: linear-gradient(90deg, transparent, var(--champagne) 90%, white);
+    animation-name: post-comet;
+  }
+
+  .post-spark::before {
+    animation-name: star-twinkle;
+  }
+
+  .post-flake::before {
+    animation-name: post-snow;
+    animation-timing-function: linear;
+  }
+
+  .post-swirl::before {
+    animation-name: post-drift;
+    animation-timing-function: linear;
+  }
+
+  .post-swirl:nth-child(even)::before {
+    animation-direction: reverse;
+  }
+
+  /* With no margins to spare, put one small accent above each section. */
+  @media (max-width: 959px) {
+    .long-post #post-content h2::before {
+      content: "";
+      display: block;
+      width: 28px;
+      height: 28px;
+      margin: 0 auto 18px;
+      background: var(--accent-image);
+      opacity: .55;
+    }
+
+    .long-post #post-content h2.in-view::before {
+      animation: post-turn 14s linear infinite;
+    }
+
+    [data-season="new-year"] .long-post #post-content h2::before {
+      width: 160px;
+      background: url("../img/new-year-ornament.svg") center / contain no-repeat;
+    }
+
+    [data-season="new-year"] .long-post #post-content h2.in-view::before {
+      animation: star-twinkle 4.8s ease-in-out infinite;
+    }
+
+    [data-season="new-year"] .long-post #post-content h2:nth-of-type(even)::before {
+      width: 62px;
+      height: 62px;
+      background-image: url("../img/new-year-firework.svg");
+    }
+
+    [data-season="new-year"] .long-post #post-content h2.in-view:nth-of-type(even)::before {
+      animation: post-bloom 5s ease-out -1s infinite;
+    }
+  }
+}
+
+@keyframes post-comet {
+  0%, 62% { opacity: 0; transform: translate(-75%, -32px) rotate(25deg) scaleX(.1); }
+  70% { opacity: .95; }
+  84%, 100% { opacity: 0; transform: translate(80%, 40px) rotate(25deg); }
+}
+
+@keyframes post-bloom {
+  0% { opacity: 0; transform: scale(.1); }
+  24% { opacity: 1; transform: scale(.85); }
+  85%, 100% { opacity: 0; transform: scale(1.05); }
+}
+
+@keyframes post-snow {
+  0% { opacity: 0; transform: translate(-12px, -100px) rotate(0deg); }
+  30% { opacity: .45; transform: translate(10px, -40px) rotate(48deg); }
+  70% { opacity: .36; transform: translate(-8px, 40px) rotate(112deg); }
+  100% { opacity: 0; transform: translate(14px, 100px) rotate(160deg); }
+}
+
+@keyframes post-drift {
+  0% { opacity: .09; transform: translate(-9%, -20%) rotate(0deg); }
+  50% { opacity: .21; transform: translate(9%, 20%) rotate(180deg); }
+  100% { opacity: .09; transform: translate(-9%, -20%) rotate(360deg); }
+}
+
+@keyframes post-turn {
+  to { transform: rotate(360deg); }
+}

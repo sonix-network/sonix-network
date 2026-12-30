@@ -1,0 +1,17 @@
+{{ $single := page.IsPage }}
+{{ with .Resources.GetMatch "cover.*" }}
+  {{ $small := .Fit "600x600 webp q82" }}
+  {{ $large := .Fit "1200x1200 webp q85" }}
+  <img class="blog-cover{{ if $.Params.logo_background }} blog-cover-logo{{ end }}" src="{{ $small.RelPermalink }}"
+       {{ with $.Params.logo_background }}style="background-color: {{ . }}"{{ end }}
+       {{ if gt $large.Width $small.Width }}
+       srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w"
+       sizes="(max-width: 767px) calc(100vw - 30px), {{ if $single }}760px{{ else }}(max-width: 1199px) 46vw, 555px{{ end }}"
+       {{ end }}
+       width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Params.banner_alt }}"
+       {{ if not $single }}loading="lazy"{{ end }} decoding="async">
+{{ else }}
+  {{ if not $single }}
+    <div class="blog-placeholder" aria-hidden="true">{{ .Params.asn | default .Site.Title }}</div>
+  {{ end }}
+{{ end }}

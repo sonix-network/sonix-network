@@ -25,6 +25,7 @@
                   {{ $current := . }}
 
                   {{ range .Site.Menus.main.ByWeight }}
+                  {{ if and (eq .Identifier "menu.blog") (not site.Params.showBlogLinks) }}{{ continue }}{{ end }}
                   {{ $topLevel := replace .URL "/" "" }}
                   {{ $active := "" }}
 

@@ -7,7 +7,7 @@
 <meta name="author" content="{{ .Param "author" }}" />
 {{ $keywords := .Site.Params.defaultKeywords | default (slice "" | first 0) }}
 {{ if isset .Params "tags" }}{{ range .Params.tags }}{{ $keywords = $keywords | append . }}{{ end }}{{ end }}
-{{ if isset .Params "keywords" }}{{ range .Params.keywords }}{{ $keywords = $keywords | append . }}{{ end }}{{ end }}
+{{ range .Keywords }}{{ $keywords = $keywords | append . }}{{ end }}
 {{ if gt (len $keywords) 0 }}
 <meta name="keywords" content="{{ delimit (uniq $keywords) ", " }}">
 {{ end }}
@@ -52,38 +52,58 @@
 <!-- swiper carousel CSS -->
 <link href="{{ "css/swiper-bundle.min.css" | relURL }}" rel="stylesheet">
 {{ end }}
-{{ $season := .Site.Params.seasonalTheme }}
-{{ if in (slice "christmas" "new-year") $season }}
-<link href="{{ printf "css/%s.css" $season | relURL }}?{{ now.Unix }}" rel="stylesheet">
+{{ $season := .Site.Params.seasonalTheme | default "none" }}
+<link id="seasonal-theme" rel="stylesheet" data-default="{{ $season }}"
+      data-css="{{ "css/" | relURL }}" data-version="{{ now.Unix }}"
+      {{ if in (slice "christmas" "new-year") $season }}href="{{ printf "css/%s.css" $season | relURL }}?{{ now.Unix }}"{{ end }}>
+{{ with resources.Get "js/season.js" | minify }}
+<script>{{ .Content | safeJS }}</script>
 {{ end }}
-{{ if eq $season "new-year" }}
-<script defer src="{{ "js/new-year.js" | relURL }}"></script>
+{{ if or (eq .Type "blog") (and .IsHome .Site.Params.showBlogLinks) }}
+<link href="{{ "css/blog.css" | relURL }}?{{ now.Unix }}" rel="stylesheet">
 {{ end }}
 
 <!-- RSS feed -->
 <link rel="alternate" href="{{ "/index.xml" | absURL }}" type="application/rss+xml" title="{{ .Site.Title }}">
+{{ $canonical := .Permalink }}
+{{ if eq .Type "blog" }}
+{{ if in (slice "section" "term") .Kind }}
+  {{ $canonical = (.Paginate .RegularPages.ByDate.Reverse).URL | absURL }}
+{{ end }}
+<link rel="canonical" href="{{ $canonical }}">
+{{ $archive := cond .IsPage .CurrentSection . }}
+{{ with $archive.OutputFormats.Get "RSS" }}
+<link rel="alternate" href="{{ .Permalink }}" type="application/rss+xml" title="{{ site.Title }} {{ $archive.Title }}">
+{{ end }}
+{{ end }}
 
 <!-- Facebook OpenGraph tags -->
 {{ $is_blog := and (eq .Type "blog") (eq .Kind "page") }}
-{{ $has_image :=  isset .Params "banner" }}
-{{ $image := cond $has_image .Params.banner (.Site.Params.default_sharing_image | default "img/sharing-default.png") }}
-{{ $is_valid_image := print "static/" $image | fileExists }}
-{{ if $is_valid_image }}
-{{ $image_ext := path.Ext $image }}
+{{ $cover := .Resources.GetMatch "cover.*" }}
+{{ $image := .Params.banner | default .Site.Params.default_sharing_image | default "img/sharing-default.png" }}
+{{ $dimensions := false }}
+{{ $image_type := "" }}
+{{ if $cover }}
+  {{ $image = $cover.Permalink }}
+  {{ $dimensions = $cover }}
+  {{ $image_type = $cover.MediaType.Type }}
+{{ else if fileExists (print "static/" $image) }}
+  {{ $dimensions = imageConfig (print "/static/" $image) }}
+  {{ $ext := strings.TrimPrefix "." (path.Ext $image) }}
+  {{ $image_type = printf "image/%s" (replace (replace $ext "jpg" "jpeg") "svg" "svg+xml") }}
+{{ end }}
+{{ if $dimensions }}
 <meta property="og:locale" content="{{ replace .Site.Language.Locale "-" "_" }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:title" content="{{ $title_plain }}">
 <meta property="og:type" content="{{ cond $is_blog "article" "website" }}">
-<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:url" content="{{ $canonical }}" />
 <meta property="og:description" content="{{ $description_plain }}">
 <meta property="og:image" content="{{ $image | absURL }}">
-<meta property="og:image:type" content="image/{{ if eq $image_ext ".svg" }}svg+xml{{ else }}{{ trim $image_ext "." }}{{ end }}">
+<meta property="og:image:type" content="{{ $image_type }}">
 {{ with .Params.banner_alt }}<meta property="og:image:alt" content="{{ . | markdownify | plainify }}">{{ end }}
-{{ $image_local :=  printf "/static/%s" $image}}
-{{ with (imageConfig $image_local) }}
-  <meta property="og:image:width" content="{{ .Width }}">
-  <meta property="og:image:height" content="{{ .Height }}">
-{{ end }}
+<meta property="og:image:width" content="{{ $dimensions.Width }}">
+<meta property="og:image:height" content="{{ $dimensions.Height }}">
 {{ end }}
 {{ with .Lastmod }}<meta property="og:updated_time" content="{{ .Format "2006-01-02T15:04:05Z0700" }}">{{ end }}
 {{ if $is_blog }}
@@ -98,13 +118,11 @@
 {{ end }}
 
 <!-- Twitter Card meta tags -->
-<meta name="twitter:card" content="summary{{ if (and $is_blog (and $has_image $is_valid_image)) }}_large_image{{ end }}">
+<meta name="twitter:card" content="summary{{ if and $is_blog $dimensions (or $cover .Params.banner) }}_large_image{{ end }}">
 {{ with .Param "twitter_site" }}<meta name="twitter:site" content="@{{ . }}">{{ end }}
 <meta name="twitter:title" content="{{ $title_plain | truncate 70 }}">
-{{ if $is_valid_image }}
+{{ if $dimensions }}
 <meta name="twitter:image" content="{{ $image | absURL }}">
 {{ end }}
 <meta name="twitter:description" content="{{ $description_plain | truncate 200 }}">
 {{ with .Param "twitter_author" }}<meta name="twitter:creator" content="@{{ . }}">{{ end }}
-
-<body class="{{ if .IsHome }}home{{ end }}"></body>

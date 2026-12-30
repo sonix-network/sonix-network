@@ -9,6 +9,22 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: 0.2px;
 }
 
+/* Keep the full menu alongside the logo until Bootstrap collapses it. */
+@media (min-width: 992px) and (max-width: 1199px) {
+  #navbar .navbar-nav > li > a {
+    letter-spacing: .04em;
+    padding-inline: 9px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  #navbar .navbar-nav > li > a {
+    font-size: 12.5px;
+    letter-spacing: .01em;
+    padding-inline: 5px;
+  }
+}
+
 .box-image-text .image {
     min-height: 190px;
     max-height: 190px;
@@ -947,4 +963,44 @@ section, div.section {
 
 #copyright a:hover {
   text-decoration: underline;
+}
+
+#season-switch {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  margin: -7px 0 -7px 4px;
+  border: none;
+  border-radius: 50%;
+  vertical-align: middle;
+  color: var(--champagne, currentColor);
+  background: transparent;
+}
+
+#season-switch::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: currentColor;
+  mask: url("../img/logo.svg") 25% center / auto 100% no-repeat;
+  opacity: .7;
+}
+
+#season-switch:is(:hover, :focus-visible) {
+  background: #ffffff20;
+  color: white;
+}
+
+#season-switch:focus-visible {
+  outline: 2px solid currentColor;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #season-switch::before {
+    transition: transform .6s ease-out;
+  }
+
+  #season-switch:is(:hover, :focus-visible)::before {
+    transform: rotate(144deg);
+  }
 }

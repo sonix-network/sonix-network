@@ -1,9 +1,11 @@
-(() => {
+export function decorateNewYear() {
+  const decorations = [];
   function decoration(parent, className) {
     const element = document.createElement('span');
     element.className = className;
     element.setAttribute('aria-hidden', 'true');
     parent.appendChild(element);
+    decorations.push(element);
     return element;
   }
 
@@ -42,9 +44,10 @@
     }
   });
 
+  let observer;
   if ('IntersectionObserver' in window) {
     // Exclude the portion of the page covered by the sticky navigation.
-    const observer = new IntersectionObserver(entries => {
+    observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         entry.target.classList.toggle('new-year-offscreen', !entry.isIntersecting);
       }
@@ -52,4 +55,10 @@
     sections.forEach(section => observer.observe(section));
     document.querySelectorAll('.bar.background-pentagon').forEach(divider => observer.observe(divider));
   }
-})();
+
+  return () => {
+    observer?.disconnect();
+    decorations.forEach(element => element.remove());
+    document.querySelectorAll('.new-year-offscreen').forEach(el => el.classList.remove('new-year-offscreen'));
+  };
+}
