@@ -134,9 +134,9 @@ enableGitInfo = true
     githash = "N/A"
 
     style = "blue"
-    seasonalTheme = "christmas"
+    seasonalTheme = "new-year"
     # Show the blog in navigation, Quick Links and the homepage. Direct URLs always work.
-    showBlogLinks = false
+    showBlogLinks = true
 
     copyright = "Copyright © SONIX 2026. All rights reserved."
 

@@ -11,12 +11,11 @@ GitHub Actions will package and deploy the site.
 
 ## Seasonal themes
 
-The site defaults to Christmas. The `seasonalTheme` setting under `[params]`
-in `config.toml` replaces `christmasTheme`. Set it to `"christmas"`, `"new-year"`
-or `"none"` for the regular site.
+The site defaults to New Year. Set `seasonalTheme` under `[params]` in
+`config.toml` to `"new-year"`, `"christmas"` or `"none"` for the regular site.
 
-Run `make run` to preview the configured theme. To preview New Year without
-changing the default, run `HUGO_PARAMS_SEASONALTHEME=new-year make run`.
+Run `make run` to preview the configured theme. To preview Christmas without
+changing the default, run `HUGO_PARAMS_SEASONALTHEME=christmas make run`.
 
 The small SONIX swirl beside the footer copyright cycles through Christmas,
 New Year and standard. The choice stays in the current browser. Selecting the
@@ -24,10 +23,10 @@ configured default again clears the override.
 
 ## Blog visibility
 
-Set `showBlogLinks = true` under `[params]` in `config.toml` to show the Blog
-link in the main menu and footer, topic links in sidebars and the latest
-posts on the homepage.
-The default is `false`. Preview the links with `HUGO_PARAMS_SHOWBLOGLINKS=true make run`.
+The site defaults to `showBlogLinks = true` under `[params]` in `config.toml`.
+This shows the Blog link in the main menu and footer, topic links in sidebars
+and the two latest posts on the homepage. To preview the site with these links
+hidden, run `HUGO_PARAMS_SHOWBLOGLINKS=false make run`.
 
 This setting only controls navigation. The archive at `/blog/`, individual
 articles and topics at `/blog/tags/` remain in the sitemap. RSS feeds
